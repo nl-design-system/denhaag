@@ -15,10 +15,10 @@ import Header from './CardAsLinkHeader';
 import Body from './CardAsLinkBody';
 import Meta from './CardAsLinkMetadata';
 
-export type CardAsLinkAppearance = 'default' | 'archived' | 'list';
+export type CardAsLinkAppearance = 'default' | 'archived';
 
 /** Which color theme/layout the card uses */
-export type CardAsLinkVariant = 'default' | 'case' | 'case-extended' | 'plan' | 'product';
+export type CardAsLinkVariant = 'default' | 'case' | 'case-extended' | 'plan' | 'product' | 'list';
 
 /** Allow real heading levels, never h1 (that belongs to the page itself) */
 export type CardAsLinkHeadingLevel = 2 | 3 | 4 | 5 | 6;

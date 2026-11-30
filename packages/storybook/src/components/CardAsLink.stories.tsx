@@ -35,14 +35,14 @@ const meta: Meta<typeof CardAsLink> = {
     },
     appearance: {
       type: 'string',
-      options: [undefined, 'archived', 'list'],
+      options: [undefined, 'archived'],
       control: {
         type: 'select',
       },
     },
     variant: {
       type: 'string',
-      options: ['default', 'case', 'case-extended', 'plan', 'product'],
+      options: ['default', 'case', 'case-extended', 'plan', 'product', 'list'],
       control: {
         type: 'select',
       },
@@ -356,7 +356,7 @@ export const CaseExtendedWithDescriptionListAndStatus: Story = {
 export const List: Story = {
   args: {
     ...Default.args,
-    appearance: 'list',
+    variant: 'list',
     href: '#',
   },
 };
@@ -364,7 +364,7 @@ export const List: Story = {
 export const ListWithDate: Story = {
   args: {
     ...Default.args,
-    appearance: 'list',
+    variant: 'list',
     metadata: (
       <time dateTime={new Date('2020-01-22').toISOString()}>
         {formatDate({ dateTime: '2020-01-22', locale: templateLocale, format: longDateOptions })[0]}
@@ -377,7 +377,7 @@ export const ListWithDate: Story = {
 export const ListWithMetaData: Story = {
   args: {
     ...Default.args,
-    appearance: 'list',
+    variant: 'list',
     metadata: 'VTH-TEST-2024-02437',
     href: '#',
   },

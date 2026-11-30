@@ -1,47 +1,3 @@
-@mixin list-view {
-  --denhaag-card-as-link-min-block-size: none;
-  --denhaag-card-as-link-background-color: none;
-  --denhaag-card-as-link-padding-block-start: 0px;
-  --denhaag-card-as-link-border-style: var(--denhaag-card-as-link-list-border-style);
-  --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-list-border-width);
-  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-list-border-color);
-  --denhaag-card-as-link-before-display: none;
-
-  // The outer Wrapper switches to a column layout here.
-  // In small viewports, the card stacks vertically instead of showing
-  // Header/Body next to Footer in a row.
-  // The Wrapper only handles the layout structure, not any spacing.
-  // It also handles the layout when the Card changes into a list-view on smaller screens.
-  --denhaag-card-as-link-wrapper-flex-direction: column;
-
-  // The Wrapper itself has no padding at all. Instead, Header supplies
-  // the top and left space around the whole block, and Footer supplies
-  // the bottom and right space. Body has no padding of its own, it just
-  // lines up with Header on the left.
-  --denhaag-card-as-link-header-padding-block-start: var(--denhaag-card-as-link-list-wrapper-padding-block-start);
-  --denhaag-card-as-link-header-padding-block-end: 0px;
-  --denhaag-card-as-link-header-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
-  --denhaag-card-as-link-header-padding-inline-end: 0px;
-  --denhaag-card-as-link-body-padding-block-start: 0px;
-  --denhaag-card-as-link-body-padding-block-end: 0px;
-  --denhaag-card-as-link-body-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
-  --denhaag-card-as-link-body-padding-inline-end: 0px;
-  --denhaag-card-as-link-footer-padding-block-start: 0px;
-  --denhaag-card-as-link-footer-padding-block-end: var(--denhaag-card-as-link-list-wrapper-padding-block-end);
-  --denhaag-card-as-link-footer-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
-  --denhaag-card-as-link-footer-padding-inline-end: var(--denhaag-card-as-link-list-wrapper-padding-inline-end);
-
-  // The decoration strip should not take up space in the stacked list layout.
-  --denhaag-card-as-link-decoration-display: none;
-  --denhaag-card-as-link-decoration-background-color: none;
-  --denhaag-card-as-link-decoration-paper-background-color: none;
-  --denhaag-card-as-link-color: var(--denhaag-card-as-link-list-color);
-  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-list-heading-color);
-  --denhaag-card-as-link-heading-font-size: var(--denhaag-card-as-link-list-heading-font-size);
-  --denhaag-card-as-link-pre-heading-font-size: var(--denhaag-card-as-link-list-pre-heading-font-size);
-  --denhaag-card-as-link-footer-gap: var(--denhaag-card-as-link-list-footer-gap);
-}
-
 @mixin case-default {
   --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-background-color);
   --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-case-border-width);
@@ -152,9 +108,42 @@
   --denhaag-card-as-link-border-radius: var(--denhaag-card-as-link-product-border-radius);
 }
 
+@mixin list-default {
+  --denhaag-card-as-link-min-block-size: none;
+  --denhaag-card-as-link-max-inline-size: none;
+  --denhaag-card-as-link-background-color: none;
+  --denhaag-card-as-link-padding-block-start: 0px;
+  --denhaag-card-as-link-border-style: var(--denhaag-card-as-link-list-border-style);
+  --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-list-border-width);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-list-border-color);
+
+  // The card itself has no padding at all. Instead, Header supplies
+  // the top and left space around the whole block, and Footer supplies
+  // the bottom and right space. Body has no padding of its own, it just
+  // lines up with Header on the left.
+  --denhaag-card-as-link-header-padding-block-start: var(--denhaag-card-as-link-list-wrapper-padding-block-start);
+  --denhaag-card-as-link-header-padding-block-end: 0px;
+  --denhaag-card-as-link-header-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
+  --denhaag-card-as-link-header-padding-inline-end: 0px;
+  --denhaag-card-as-link-body-padding-block-start: 0px;
+  --denhaag-card-as-link-body-padding-block-end: 0px;
+  --denhaag-card-as-link-body-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
+  --denhaag-card-as-link-body-padding-inline-end: 0px;
+  --denhaag-card-as-link-footer-padding-block-start: 0px;
+  --denhaag-card-as-link-footer-padding-block-end: var(--denhaag-card-as-link-list-wrapper-padding-block-end);
+  --denhaag-card-as-link-footer-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
+  --denhaag-card-as-link-footer-padding-inline-end: var(--denhaag-card-as-link-list-wrapper-padding-inline-end);
+  --denhaag-card-as-link-color: var(--denhaag-card-as-link-list-color);
+  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-list-heading-color);
+  --denhaag-card-as-link-heading-font-size: var(--denhaag-card-as-link-list-heading-font-size);
+  --denhaag-card-as-link-pre-heading-font-size: var(--denhaag-card-as-link-list-pre-heading-font-size);
+  --denhaag-card-as-link-footer-gap: var(--denhaag-card-as-link-list-footer-gap);
+}
+
 .denhaag-card-as-link {
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   width: 100%;
   max-inline-size: var(--denhaag-card-as-link-max-inline-size);
   min-block-size: var(--denhaag-card-as-link-min-block-size);
@@ -165,14 +154,7 @@
   position: relative;
   box-sizing: border-box;
   overflow: hidden;
-
-  @media (width <= 480px) {
-    @include list-view;
-  }
-
-  &--list {
-    @include list-view;
-  }
+  perspective: 1800px;
 
   &:hover {
     cursor: pointer;
@@ -189,10 +171,6 @@
     --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-focus-border-color);
     --denhaag-card-as-link-color: var(--denhaag-card-as-link-focus-color);
     --denhaag-card-as-link-decoration-background-color: var(--denhaag-card-as-link-focus-decoration-background-color);
-
-    @media (width <= 480px) {
-      @include list-view;
-    }
   }
 
   // Active must come after focus so it remains visible while clicking.
@@ -220,16 +198,8 @@
       z-index: 1;
     }
 
-    @media (width <= 480px) {
-      @include list-view;
-    }
-
     &:hover {
       @include case-hover;
-
-      @media (width <= 480px) {
-        @include list-view;
-      }
     }
 
     &:has(:focus-visible),
@@ -237,35 +207,19 @@
       outline: var(--denhaag-focus-border);
 
       @include case-focus;
-
-      @media (width <= 480px) {
-        @include list-view;
-      }
     }
 
     // Same as above. Active must come after focus so it remains visible while clicking.
     // Both states can apply at once, and the last matching rule wins.
     &:active {
       @include case-active;
-
-      @media (width <= 480px) {
-        @include list-view;
-      }
     }
 
     &.denhaag-card-as-link--archived {
       @include case-archived-default;
 
-      @media (width <= 480px) {
-        @include list-view;
-      }
-
       &:hover {
         @include case-archived-hover;
-
-        @media (width <= 480px) {
-          @include list-view;
-        }
       }
 
       &:has(:focus-visible),
@@ -273,20 +227,12 @@
         outline: var(--denhaag-focus-border);
 
         @include case-focus;
-
-        @media (width <= 480px) {
-          @include list-view;
-        }
       }
 
       // Same as above again. Active must come after focus so it remains visible while clicking.
       // Both states can apply at once, and the last matching rule wins.
       &:active {
         @include case-archived-active;
-
-        @media (width <= 480px) {
-          @include list-view;
-        }
       }
     }
   }
@@ -296,16 +242,8 @@
 
     @include plan-default;
 
-    @media (width <= 480px) {
-      @include list-view;
-    }
-
     &:hover {
       @include plan-hover;
-
-      @media (width <= 480px) {
-        @include list-view;
-      }
     }
 
     &:has(:focus-visible),
@@ -313,35 +251,19 @@
       outline: var(--denhaag-focus-border);
 
       @include case-focus;
-
-      @media (width <= 480px) {
-        @include list-view;
-      }
     }
 
     // Same as above. Active must come after focus so it remains visible while clicking.
     // Both states can apply at once, and the last matching rule wins.
     &:active {
       @include plan-active;
-
-      @media (width <= 480px) {
-        @include list-view;
-      }
     }
 
     &.denhaag-card-as-link--archived {
       @include plan-archived-default;
 
-      @media (width <= 480px) {
-        @include list-view;
-      }
-
       &:hover {
         @include plan-archived-hover;
-
-        @media (width <= 480px) {
-          @include list-view;
-        }
       }
 
       &:has(:focus-visible),
@@ -349,20 +271,12 @@
         outline: var(--denhaag-focus-border);
 
         @include case-focus;
-
-        @media (width <= 480px) {
-          @include list-view;
-        }
       }
 
       // Same as above again. Active must come after focus so it remains visible while clicking.
       // Both states can apply at once, and the last matching rule wins.
       &:active {
         @include plan-archived-active;
-
-        @media (width <= 480px) {
-          @include list-view;
-        }
       }
     }
   }
@@ -372,5 +286,11 @@
 
     border-block-start: var(--denhaag-card-as-link-product-border-block-start-width) solid
       var(--denhaag-card-as-link-product-border-block-start-color);
+  }
+
+  // The list variant only sets its default look. Hover, focus and active
+  // come from the base rules above, which have a higher specificity.
+  &--list {
+    @include list-default;
   }
 }
