@@ -1,0 +1,15 @@
+{
+  "common": {
+    "border-style": {
+      "default": { "value": "{denhaag.border-style.solid}" }
+    },
+    "focus": {
+      "border-style": { "value": "{denhaag.border-style.dashed}" }
+    }
+  },
+  "basis": {
+    "focus": {
+      "border-style": { "value": "{denhaag.border-style.dashed}" }
+    }
+  }
+}
