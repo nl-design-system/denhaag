@@ -251,13 +251,13 @@ importers:
         version: 2.1.1
 
   components/Button:
-    dependencies:
-      '@gemeente-denhaag/icons':
-        specifier: workspace:*
-        version: link:../Icons
-      clsx:
-        specifier: 2.1.1
-        version: 2.1.1
+    devDependencies:
+      '@nl-design-system-candidate/button-css':
+        specifier: 2.0.0
+        version: 2.0.0
+      '@nl-design-system-candidate/button-react':
+        specifier: 1.1.0
+        version: 1.1.0(@babel/runtime@7.29.7)(react@19.3.1)
 
   components/ButtonGroup: {}
 
@@ -999,9 +999,6 @@ importers:
       '@gemeente-denhaag/breadcrumb':
         specifier: workspace:*
         version: link:../../components/Breadcrumb
-      '@gemeente-denhaag/button':
-        specifier: workspace:*
-        version: link:../../components/Button
       '@gemeente-denhaag/button-group':
         specifier: workspace:*
         version: link:../../components/ButtonGroup
@@ -3655,6 +3652,15 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
+
+  '@nl-design-system-candidate/button-css@2.0.0':
+    resolution: {integrity: sha512-puG1A5YET0y2acDOaPml59p4oo7+rQz69gPss3AX3wgNwzNn3r/sZTSpmiC+spOwBP+kvdMp19cyKcOkEhiorw==}
+
+  '@nl-design-system-candidate/button-react@1.1.0':
+    resolution: {integrity: sha512-Zi2QGpAq6/AWkL0hf9BNcNp8AQUV5yyDcKw7WDBuZ3W0ci/EF46ZfvntTbbBpHX09lYqS6F4Vf7hPGh1BdGxTg==}
+    peerDependencies:
+      '@babel/runtime': ^7
+      react: ^18 || ^19
 
   '@nl-design-system-candidate/data-badge-css@1.0.5':
     resolution: {integrity: sha512-CDcXpGQDonWIw9omDL5O/rn1IaS0y8s4WprVDCZRwYKOgpIE6N3T4MwiuESzijldhT4lnYIxK1q3jdp2G8enFQ==}
@@ -12257,6 +12263,14 @@ snapshots:
       '@emnapi/runtime': 1.9.2
       '@tybys/wasm-util': 0.10.2
     optional: true
+
+  '@nl-design-system-candidate/button-css@2.0.0': {}
+
+  '@nl-design-system-candidate/button-react@1.1.0(@babel/runtime@7.29.7)(react@19.3.1)':
+    dependencies:
+      '@babel/runtime': 7.29.7
+      clsx: 2.1.1
+      react: 19.3.1
 
   '@nl-design-system-candidate/data-badge-css@1.0.5': {}
 

@@ -47,7 +47,7 @@ export const Actions: Story = {
       },
       {
         children: 'Cancel',
-        variant: 'secondary-action',
+        purpose: 'secondary',
         onClick: () => console.log('Cancel'),
       },
     ],

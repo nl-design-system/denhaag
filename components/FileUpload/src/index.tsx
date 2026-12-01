@@ -122,7 +122,7 @@ export const FileUpload = ({
       onDrop={handleZoneDrop}
     >
       <Paragraph className="denhaag-file-upload__label">{text}</Paragraph>
-      <Button variant="secondary-action" icon={<FolderIcon />} onClick={openFileDialog}>
+      <Button purpose="secondary" iconStart={<FolderIcon />} onClick={openFileDialog}>
         {buttonLabel}
       </Button>
       <input

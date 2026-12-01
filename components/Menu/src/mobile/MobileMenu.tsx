@@ -166,7 +166,12 @@ export const MobileMenu = ({ navigation, languageSwitcherMenu, logoutButton, Lin
       <div className="denhaag-mobile-menu-actions">
         {logoutButton && (
           <div className="denhaag-button-group">
-            <Button tabIndex={menuScrolled ? -1 : undefined} icon={<LogOutIcon />} onClick={logoutButton.onLogoutClick}>
+            <Button
+              purpose="primary"
+              tabIndex={menuScrolled ? -1 : undefined}
+              iconStart={<LogOutIcon />}
+              onClick={logoutButton.onLogoutClick}
+            >
               {logoutButton.label}
             </Button>
           </div>

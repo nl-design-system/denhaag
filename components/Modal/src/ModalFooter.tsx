@@ -13,7 +13,7 @@ export const ModalFooter = ({ actions }: ModalFooterProps) => {
   return (
     <footer className="denhaag-modal__footer">
       {actions.map((action, index) => (
-        <Button key={`modal-footer-action-${index}`} {...action} />
+        <Button key={`modal-footer-action-${index}`} purpose="primary" {...action} />
       ))}
     </footer>
   );
