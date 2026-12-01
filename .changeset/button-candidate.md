@@ -6,6 +6,7 @@
 "@gemeente-denhaag/menu": patch
 "@gemeente-denhaag/modal": patch
 "@gemeente-denhaag/components-css": major
+"@gemeente-denhaag/design-tokens": major
 ---
 
 Button is nu gebaseerd op `@nl-design-system-candidate/button-react` en `@nl-design-system-candidate/button-css`.
@@ -20,3 +21,11 @@ Breaking changes in `Button`:
 - De classnames zijn `nl-button*` in plaats van `denhaag-button*`.
 - `StatusButton` (en de types `StatusButtonProps`, `LoadingState` en `LoadingStateButtonLabels`) is verwijderd.
 - De Button CSS zit niet meer in `@gemeente-denhaag/components-css`.
+
+Design tokens:
+
+- Nieuw: `nl.button.*` component tokens, overgenomen uit de HDS Library in Figma.
+- Nieuw: ontbrekende common color tokens uit Figma: `basis.color.selected.border-*`, de groepen `highlight-inverse` en `selected-inverse`, `basis.focus.*`, de kleuren van `basis.form-control.*`, `basis.heading.color` en `common.action-3.*`.
+- De common color tokens verwijzen nu alleen nog naar primitives.
+- Breaking: `basis.color.heading.color` heet nu `basis.heading.color` (zoals in NL Design System en Figma).
+- Breaking: de ongebruikte tokens `basis.color.positive.bg-document`, `bg-subtle` en `border-subtle` zijn verwijderd.

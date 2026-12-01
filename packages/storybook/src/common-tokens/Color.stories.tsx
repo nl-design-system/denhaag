@@ -6,7 +6,19 @@ import { getTokenGroup, getTokenRows, path2css } from '../denhaag/util';
 
 type Story = StoryObj<typeof meta>;
 
-const colorTokenRows = getTokenRows(tokens.basis.color);
+// Only the color tokens: `basis.focus` and `basis.form-control` also contain sizes and widths
+const isColorToken = (token: { path: string[] }) => token.path.some((part) => part.includes('color'));
+
+const colorTokenRows = [
+  ...getTokenRows(tokens.basis.color),
+  ...getTokenRows(tokens.basis.heading),
+  ...getTokenRows(tokens.basis.focus),
+  ...getTokenRows(tokens.basis['form-control']),
+  ...getTokenRows(tokens.common['action-3']),
+].filter(isColorToken);
+
+// `basis.color.accent-1.bg-default` -> `accent-1 bg-default`, `basis.focus.color` -> `focus color`
+const getTokenName = (path: string[]) => (path[1] === 'color' ? path.slice(2) : path.slice(1)).join(' ');
 
 const meta: Meta = {
   title: 'Common Tokens/Color',
@@ -39,7 +51,7 @@ const meta: Meta = {
                       </tr>
                     )}
                     <tr>
-                      <td>{token.path.slice(2).join(' ')}</td>
+                      <td>{getTokenName(token.path)}</td>
                       <td>
                         <code>{path2css(token.path)}</code>
                       </td>
