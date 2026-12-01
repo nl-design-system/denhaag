@@ -1,0 +1,859 @@
+{
+  "nl": {
+    "button": {
+      "border-radius": {
+        "value": "{basis.border-radius.md}"
+      },
+      "column-gap": {
+        "value": "{basis.space.text.xs}"
+      },
+      "font-family": {
+        "value": "{basis.text.font-family.default}"
+      },
+      "min-block-size": {
+        "value": "{basis.space.block.min.5xl}"
+      },
+      "min-inline-size": {
+        "value": "{basis.space.inline.min.5xl}"
+      },
+      "padding-block-end": {
+        "value": "{basis.space.block.md}"
+      },
+      "padding-block-start": {
+        "value": "{basis.space.block.md}"
+      },
+      "padding-inline-end": {
+        "value": "{basis.space.inline.xl}"
+      },
+      "padding-inline-start": {
+        "value": "{basis.space.inline.xl}"
+      },
+      "focus": {
+        "background-color": {
+          "value": "{basis.focus.background-color}"
+        },
+        "border-color": {
+          "value": "{basis.color.transparent}"
+        },
+        "color": {
+          "value": "{basis.focus.color}"
+        }
+      },
+      "icon": {
+        "size": {
+          "value": "{basis.size.icon.md}"
+        }
+      },
+      "icon-only": {
+        "padding-block-end": {
+          "value": "{basis.space.block.md}"
+        },
+        "padding-block-start": {
+          "value": "{basis.space.block.md}"
+        },
+        "padding-inline-end": {
+          "value": "{basis.space.inline.md}"
+        },
+        "padding-inline-start": {
+          "value": "{basis.space.inline.md}"
+        }
+      },
+      "default": {
+        "background-color": {
+          "value": "{basis.color.default.bg-default}"
+        },
+        "border-color": {
+          "value": "{common.action-3.border-default}"
+        },
+        "border-width": {
+          "value": "{basis.border-width.md}"
+        },
+        "color": {
+          "value": "{basis.color.default.color-default}"
+        },
+        "font-size": {
+          "value": "{basis.text.font-size.md}"
+        },
+        "font-weight": {
+          "value": "{basis.text.font-weight.default}"
+        },
+        "line-height": {
+          "value": "{basis.text.line-height.md}"
+        },
+        "active": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{common.action-3.border-active}"
+          },
+          "color": {
+            "value": "{common.action-3.color-active}"
+          }
+        },
+        "disabled": {
+          "background-color": {
+            "value": "{basis.color.disabled.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.disabled.color-subtle}"
+          }
+        },
+        "hover": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{common.action-3.border-hover}"
+          },
+          "color": {
+            "value": "{common.action-3.color-hover}"
+          }
+        },
+        "pressed": {
+          "background-color": {
+            "value": "{basis.color.selected.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.selected.border-default}"
+          },
+          "color": {
+            "value": "{basis.color.selected.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.selected.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.selected.border-active}"
+            },
+            "color": {
+              "value": "{basis.color.selected.color-active}"
+            }
+          },
+          "disabled": {
+            "background-color": {
+              "value": "{basis.color.disabled-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.disabled-inverse.color-subtle}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.selected.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.selected.border-hover}"
+            },
+            "color": {
+              "value": "{basis.color.selected.color-hover}"
+            }
+          }
+        }
+      },
+      "primary": {
+        "background-color": {
+          "value": "{basis.color.action-1-inverse.bg-default}"
+        },
+        "border-color": {
+          "value": "{basis.color.transparent}"
+        },
+        "border-width": {
+          "value": "{basis.border-width.md}"
+        },
+        "color": {
+          "value": "{basis.color.action-1-inverse.color-default}"
+        },
+        "font-size": {
+          "value": "{basis.text.font-size.md}"
+        },
+        "font-weight": {
+          "value": "{basis.text.font-weight.default}"
+        },
+        "line-height": {
+          "value": "{basis.text.line-height.md}"
+        },
+        "active": {
+          "background-color": {
+            "value": "{basis.color.action-1-inverse.bg-active}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.action-1-inverse.color-active}"
+          }
+        },
+        "disabled": {
+          "background-color": {
+            "value": "{basis.color.disabled.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.disabled.color-subtle}"
+          }
+        },
+        "hover": {
+          "background-color": {
+            "value": "{basis.color.action-1-inverse.bg-hover}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.action-1-inverse.color-hover}"
+          }
+        },
+        "pressed": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{basis.color.action-1.border-default}"
+          },
+          "color": {
+            "value": "{basis.color.action-1.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.action-1.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.action-1.border-active}"
+            },
+            "color": {
+              "value": "{basis.color.action-1.color-active}"
+            }
+          },
+          "disabled": {
+            "background-color": {
+              "value": "{basis.color.disabled-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.disabled-inverse.color-default}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.selected.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.action-1.border-hover}"
+            },
+            "color": {
+              "value": "{basis.color.action-1.color-hover}"
+            }
+          }
+        },
+        "negative": {
+          "background-color": {
+            "value": "{basis.color.negative-inverse.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.negative-inverse.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.negative-inverse.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative-inverse.color-active}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.negative-inverse.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative-inverse.color-hover}"
+            }
+          },
+          "pressed": {
+            "background-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "border-color": {
+              "value": "{basis.color.negative.border-default}"
+            },
+            "color": {
+              "value": "{basis.color.negative.color-default}"
+            },
+            "active": {
+              "background-color": {
+                "value": "{basis.color.negative.bg-active}"
+              },
+              "border-color": {
+                "value": "{basis.color.negative.border-active}"
+              },
+              "color": {
+                "value": "{basis.color.negative.color-active}"
+              }
+            },
+            "hover": {
+              "background-color": {
+                "value": "{basis.color.negative.bg-hover}"
+              },
+              "border-color": {
+                "value": "{basis.color.negative.border-hover}"
+              },
+              "color": {
+                "value": "{basis.color.negative.color-hover}"
+              }
+            }
+          }
+        },
+        "positive": {
+          "background-color": {
+            "value": "{basis.color.positive-inverse.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.positive-inverse.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.positive-inverse.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.positive-inverse.color-active}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.positive-inverse.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.positive-inverse.color-hover}"
+            }
+          },
+          "pressed": {
+            "background-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "border-color": {
+              "value": "{basis.color.positive.border-default}"
+            },
+            "color": {
+              "value": "{basis.color.positive.color-default}"
+            },
+            "active": {
+              "background-color": {
+                "value": "{basis.color.positive.bg-active}"
+              },
+              "border-color": {
+                "value": "{basis.color.positive.border-active}"
+              },
+              "color": {
+                "value": "{basis.color.positive.color-active}"
+              }
+            },
+            "hover": {
+              "background-color": {
+                "value": "{basis.color.positive.bg-hover}"
+              },
+              "border-color": {
+                "value": "{basis.color.positive.border-hover}"
+              },
+              "color": {
+                "value": "{basis.color.positive.color-hover}"
+              }
+            }
+          }
+        }
+      },
+      "secondary": {
+        "background-color": {
+          "value": "{basis.color.transparent}"
+        },
+        "border-color": {
+          "value": "{basis.color.action-1.border-default}"
+        },
+        "border-width": {
+          "value": "{basis.border-width.md}"
+        },
+        "color": {
+          "value": "{basis.color.action-1.color-default}"
+        },
+        "font-size": {
+          "value": "{basis.text.font-size.md}"
+        },
+        "font-weight": {
+          "value": "{basis.text.font-weight.default}"
+        },
+        "line-height": {
+          "value": "{basis.text.line-height.md}"
+        },
+        "active": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{basis.color.action-1.border-active}"
+          },
+          "color": {
+            "value": "{basis.color.action-1.color-active}"
+          }
+        },
+        "disabled": {
+          "background-color": {
+            "value": "{basis.color.disabled.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.disabled.color-subtle}"
+          }
+        },
+        "hover": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{basis.color.action-1.border-hover}"
+          },
+          "color": {
+            "value": "{basis.color.action-1.color-hover}"
+          }
+        },
+        "pressed": {
+          "background-color": {
+            "value": "{basis.color.action-1-inverse.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.action-1-inverse.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.action-1-inverse.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.action-1-inverse.color-active}"
+            }
+          },
+          "disabled": {
+            "background-color": {
+              "value": "{basis.color.disabled-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.disabled-inverse.color-subtle}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.action-1-inverse.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.action-1-inverse.color-hover}"
+            }
+          }
+        },
+        "negative": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{basis.color.negative.border-default}"
+          },
+          "color": {
+            "value": "{basis.color.negative.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "border-color": {
+              "value": "{basis.color.negative.border-active}"
+            },
+            "color": {
+              "value": "{basis.color.negative.color-active}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "border-color": {
+              "value": "{basis.color.negative.border-hover}"
+            },
+            "color": {
+              "value": "{basis.color.negative.color-hover}"
+            }
+          },
+          "pressed": {
+            "background-color": {
+              "value": "{basis.color.negative-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative-inverse.color-default}"
+            },
+            "active": {
+              "background-color": {
+                "value": "{basis.color.negative-inverse.bg-active}"
+              },
+              "border-color": {
+                "value": "{basis.color.transparent}"
+              },
+              "color": {
+                "value": "{basis.color.negative-inverse.color-active}"
+              }
+            },
+            "hover": {
+              "background-color": {
+                "value": "{basis.color.negative-inverse.bg-hover}"
+              },
+              "border-color": {
+                "value": "{basis.color.transparent}"
+              },
+              "color": {
+                "value": "{basis.color.negative-inverse.color-hover}"
+              }
+            }
+          }
+        },
+        "positive": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{basis.color.positive.border-default}"
+          },
+          "color": {
+            "value": "{basis.color.positive.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "border-color": {
+              "value": "{basis.color.positive.border-active}"
+            },
+            "color": {
+              "value": "{basis.color.positive.color-active}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "border-color": {
+              "value": "{basis.color.positive.border-hover}"
+            },
+            "color": {
+              "value": "{basis.color.positive.color-hover}"
+            }
+          },
+          "pressed": {
+            "background-color": {
+              "value": "{basis.color.positive-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.positive-inverse.color-default}"
+            },
+            "active": {
+              "background-color": {
+                "value": "{basis.color.positive-inverse.bg-active}"
+              },
+              "border-color": {
+                "value": "{basis.color.transparent}"
+              },
+              "color": {
+                "value": "{basis.color.positive-inverse.color-active}"
+              }
+            },
+            "hover": {
+              "background-color": {
+                "value": "{basis.color.positive-inverse.bg-hover}"
+              },
+              "border-color": {
+                "value": "{basis.color.transparent}"
+              },
+              "color": {
+                "value": "{basis.color.positive-inverse.color-hover}"
+              }
+            }
+          }
+        }
+      },
+      "subtle": {
+        "background-color": {
+          "value": "{basis.color.transparent}"
+        },
+        "border-color": {
+          "value": "{basis.color.transparent}"
+        },
+        "border-width": {
+          "value": "{basis.border-width.none}"
+        },
+        "color": {
+          "value": "{basis.color.action-1.color-default}"
+        },
+        "font-size": {
+          "value": "{basis.text.font-size.md}"
+        },
+        "font-weight": {
+          "value": "{basis.text.font-weight.default}"
+        },
+        "line-height": {
+          "value": "{basis.text.line-height.md}"
+        },
+        "active": {
+          "background-color": {
+            "value": "{basis.color.default.bg-active}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.action-1.color-active}"
+          }
+        },
+        "disabled": {
+          "background-color": {
+            "value": "{basis.color.disabled.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.disabled.color-subtle}"
+          }
+        },
+        "hover": {
+          "background-color": {
+            "value": "{basis.color.default.bg-hover}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.action-1.color-hover}"
+          }
+        },
+        "pressed": {
+          "background-color": {
+            "value": "{basis.color.selected.bg-default}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.selected.border-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.selected.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.selected.color-active}"
+            }
+          },
+          "disabled": {
+            "background-color": {
+              "value": "{basis.color.disabled-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.disabled-inverse.color-subtle}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.selected.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.selected.color-hover}"
+            }
+          }
+        },
+        "negative": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.negative.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.negative.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative.color-active}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.negative.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative.color-hover}"
+            }
+          },
+          "pressed": {
+            "background-color": {
+              "value": "{basis.color.negative-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative-inverse.color-default}"
+            },
+            "active": {
+              "background-color": {
+                "value": "{basis.color.negative-inverse.bg-active}"
+              },
+              "border-color": {
+                "value": "{basis.color.transparent}"
+              },
+              "color": {
+                "value": "{basis.color.negative-inverse.color-active}"
+              }
+            },
+            "hover": {
+              "background-color": {
+                "value": "{basis.color.negative-inverse.bg-hover}"
+              },
+              "border-color": {
+                "value": "{basis.color.transparent}"
+              },
+              "color": {
+                "value": "{basis.color.negative-inverse.color-hover}"
+              }
+            }
+          }
+        },
+        "positive": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.positive.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.positive.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.positive.color-active}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.positive.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.positive.color-hover}"
+            }
+          },
+          "pressed": {
+            "background-color": {
+              "value": "{basis.color.positive-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.positive-inverse.color-default}"
+            },
+            "active": {
+              "background-color": {
+                "value": "{basis.color.positive-inverse.bg-active}"
+              },
+              "border-color": {
+                "value": "{basis.color.transparent}"
+              },
+              "color": {
+                "value": "{basis.color.positive-inverse.color-active}"
+              }
+            },
+            "hover": {
+              "background-color": {
+                "value": "{basis.color.positive-inverse.bg-hover}"
+              },
+              "border-color": {
+                "value": "{basis.color.transparent}"
+              },
+              "color": {
+                "value": "{basis.color.positive-inverse.color-hover}"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
