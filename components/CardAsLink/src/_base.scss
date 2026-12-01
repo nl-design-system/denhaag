@@ -1,3 +1,35 @@
+@mixin list-default {
+  --denhaag-card-as-link-min-block-size: none;
+  --denhaag-card-as-link-max-inline-size: none;
+  --denhaag-card-as-link-background-color: none;
+  --denhaag-card-as-link-padding-block-start: 0px;
+  --denhaag-card-as-link-border-style: var(--denhaag-card-as-link-list-border-style);
+  --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-list-border-width);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-list-border-color);
+
+  // The card itself has no padding at all. Instead, Header supplies
+  // the top and left space around the whole block, and Footer supplies
+  // the bottom and right space. Body has no padding of its own, it just
+  // lines up with Header on the left.
+  --denhaag-card-as-link-header-padding-block-start: var(--denhaag-card-as-link-list-wrapper-padding-block-start);
+  --denhaag-card-as-link-header-padding-block-end: 0px;
+  --denhaag-card-as-link-header-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
+  --denhaag-card-as-link-header-padding-inline-end: 0px;
+  --denhaag-card-as-link-body-padding-block-start: 0px;
+  --denhaag-card-as-link-body-padding-block-end: 0px;
+  --denhaag-card-as-link-body-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
+  --denhaag-card-as-link-body-padding-inline-end: 0px;
+  --denhaag-card-as-link-footer-padding-block-start: 0px;
+  --denhaag-card-as-link-footer-padding-block-end: var(--denhaag-card-as-link-list-wrapper-padding-block-end);
+  --denhaag-card-as-link-footer-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
+  --denhaag-card-as-link-footer-padding-inline-end: var(--denhaag-card-as-link-list-wrapper-padding-inline-end);
+  --denhaag-card-as-link-color: var(--denhaag-card-as-link-list-color);
+  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-list-heading-color);
+  --denhaag-card-as-link-heading-font-size: var(--denhaag-card-as-link-list-heading-font-size);
+  --denhaag-card-as-link-pre-heading-font-size: var(--denhaag-card-as-link-list-pre-heading-font-size);
+  --denhaag-card-as-link-footer-gap: var(--denhaag-card-as-link-list-footer-gap);
+}
+
 @mixin case-default {
   --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-background-color);
   --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-case-border-width);
@@ -106,38 +138,6 @@
 
 @mixin product-default {
   --denhaag-card-as-link-border-radius: var(--denhaag-card-as-link-product-border-radius);
-}
-
-@mixin list-default {
-  --denhaag-card-as-link-min-block-size: none;
-  --denhaag-card-as-link-max-inline-size: none;
-  --denhaag-card-as-link-background-color: none;
-  --denhaag-card-as-link-padding-block-start: 0px;
-  --denhaag-card-as-link-border-style: var(--denhaag-card-as-link-list-border-style);
-  --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-list-border-width);
-  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-list-border-color);
-
-  // The card itself has no padding at all. Instead, Header supplies
-  // the top and left space around the whole block, and Footer supplies
-  // the bottom and right space. Body has no padding of its own, it just
-  // lines up with Header on the left.
-  --denhaag-card-as-link-header-padding-block-start: var(--denhaag-card-as-link-list-wrapper-padding-block-start);
-  --denhaag-card-as-link-header-padding-block-end: 0px;
-  --denhaag-card-as-link-header-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
-  --denhaag-card-as-link-header-padding-inline-end: 0px;
-  --denhaag-card-as-link-body-padding-block-start: 0px;
-  --denhaag-card-as-link-body-padding-block-end: 0px;
-  --denhaag-card-as-link-body-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
-  --denhaag-card-as-link-body-padding-inline-end: 0px;
-  --denhaag-card-as-link-footer-padding-block-start: 0px;
-  --denhaag-card-as-link-footer-padding-block-end: var(--denhaag-card-as-link-list-wrapper-padding-block-end);
-  --denhaag-card-as-link-footer-padding-inline-start: var(--denhaag-card-as-link-list-wrapper-padding-inline-start);
-  --denhaag-card-as-link-footer-padding-inline-end: var(--denhaag-card-as-link-list-wrapper-padding-inline-end);
-  --denhaag-card-as-link-color: var(--denhaag-card-as-link-list-color);
-  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-list-heading-color);
-  --denhaag-card-as-link-heading-font-size: var(--denhaag-card-as-link-list-heading-font-size);
-  --denhaag-card-as-link-pre-heading-font-size: var(--denhaag-card-as-link-list-pre-heading-font-size);
-  --denhaag-card-as-link-footer-gap: var(--denhaag-card-as-link-list-footer-gap);
 }
 
 .denhaag-card-as-link {

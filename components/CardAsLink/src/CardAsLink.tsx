@@ -8,7 +8,6 @@ import { DescriptionList, DescriptionListProps } from '@gemeente-denhaag/descrip
 import Base from './CardAsLinkBase';
 import Footer from './CardAsLinkFooter';
 import Action from './CardAsLinkAction';
-import Wrapper from './CardAsLinkWrapper';
 import Decoration from './CardAsLinkDecoration';
 import PreHeader from './CardAsLinkPreHeader';
 import Header from './CardAsLinkHeader';
@@ -143,65 +142,63 @@ export const CardAsLink = ({
 
   return (
     <Base appearance={appearance} variant={variant}>
-      <Wrapper>
-        <Header>
-          {/*
-            <hgroup> needs a real heading (h1–h6) inside it. Without
-            `headingLevel` the title is a plain <p> label, so we only wrap
-            in <hgroup> if both `preHeading` and `headingLevel` are set.
-          */}
-          {preHeading && headingLevel ? <hgroup>{headerContent}</hgroup> : headerContent}
-        </Header>
+      <Header>
         {/*
-          All Pre-header content (Decoration, Image, Status) comes AFTER
-          the Header in the DOM. A screen reader should always hear the
-          card's subject (the Heading) first, and we can't assume an image
-          is purely decorative, it may carry meaningful alt text. The
-          Pre-header restores the usual visual position (above the
-          Heading) via a fixed CSS `order: -1` in _pre-header.scss,
-          without changing DOM/reading order.
+          <hgroup> needs a real heading (h1–h6) inside it. Without
+          `headingLevel` the title is a plain <p> label, so we only wrap
+          in <hgroup> if both `preHeading` and `headingLevel` are set.
         */}
-        {hasDecoration && (
-          <PreHeader>
-            <Decoration aria-hidden="true" />
-          </PreHeader>
-        )}
-        {hasPreHeaderImage && <PreHeader>{preHeaderImage}</PreHeader>}
-        {hasPreHeaderStatus && <PreHeader>{preHeaderStatus}</PreHeader>}
-        {/* `body` renders any content in the Body and takes priority over `descriptionList` and `subTitle`. */}
-        {bodyContent && <Body>{bodyContent}</Body>}
-        {hasFooter && (
-          <Footer>
-            {/*
-            The footer always has two fixed zones — __meta (left)
-            and __link-icon (right) — instead of relying on
-            justify-content: space-between with a variable number of
-            children, or a margin-auto trick on the link itself. That way
-            the right-hand zone always stays right-aligned, and the
-            left-hand zone always stays left-aligned, no matter which of
-            the two is empty, and no matter what's inside them (an arrow
-            icon, a plain text link, an icon from a different icon
-            library, etc.).
-          */}
-            <Meta>
-              {isCaseExtended
-                ? href && (
-                    <Action href={href} Action={Link}>
-                      {linkText}
-                    </Action>
-                  )
-                : metadata}
-            </Meta>
-            <div className="denhaag-card-as-link__link-icon">
-              {!isCaseExtended && href && (
-                <Action aria-label={title} href={href} Action={Link}>
-                  <ArrowRightIcon className="denhaag-card-as-link__arrow" />
-                </Action>
-              )}
-            </div>
-          </Footer>
-        )}
-      </Wrapper>
+        {preHeading && headingLevel ? <hgroup>{headerContent}</hgroup> : headerContent}
+      </Header>
+      {/*
+        All Pre-header content (Decoration, Image, Status) comes AFTER
+        the Header in the DOM. A screen reader should always hear the
+        card's subject (the Heading) first, and we can't assume an image
+        is purely decorative, it may carry meaningful alt text. The
+        Pre-header restores the usual visual position (above the
+        Heading) via a fixed CSS `order: -1` in _pre-header.scss,
+        without changing DOM/reading order.
+      */}
+      {hasDecoration && (
+        <PreHeader>
+          <Decoration aria-hidden="true" />
+        </PreHeader>
+      )}
+      {hasPreHeaderImage && <PreHeader>{preHeaderImage}</PreHeader>}
+      {hasPreHeaderStatus && <PreHeader>{preHeaderStatus}</PreHeader>}
+      {/* `body` renders any content in the Body and takes priority over `descriptionList` and `subTitle`. */}
+      {bodyContent && <Body>{bodyContent}</Body>}
+      {hasFooter && (
+        <Footer>
+          {/*
+          The footer always has two fixed zones — __meta (left)
+          and __link-icon (right) — instead of relying on
+          justify-content: space-between with a variable number of
+          children, or a margin-auto trick on the link itself. That way
+          the right-hand zone always stays right-aligned, and the
+          left-hand zone always stays left-aligned, no matter which of
+          the two is empty, and no matter what's inside them (an arrow
+          icon, a plain text link, an icon from a different icon
+          library, etc.).
+        */}
+          <Meta>
+            {isCaseExtended
+              ? href && (
+                  <Action href={href} Action={Link}>
+                    {linkText}
+                  </Action>
+                )
+              : metadata}
+          </Meta>
+          <div className="denhaag-card-as-link__link-icon">
+            {!isCaseExtended && href && (
+              <Action aria-label={title} href={href} Action={Link}>
+                <ArrowRightIcon className="denhaag-card-as-link__arrow" />
+              </Action>
+            )}
+          </div>
+        </Footer>
+      )}
     </Base>
   );
 };
