@@ -22,6 +22,7 @@ const tokenDefinitionPaths: Record<string, string | string[]> = {
   button: '../../../proprietary/tokens/src/components/denhaag/button.tokens.json',
   'button-group': '../../../proprietary/tokens/src/components/denhaag/button-group.tokens.json',
   'button-link': '../../../proprietary/tokens/src/components/utrecht/button.tokens.json',
+  'card-as-link': '../../../proprietary/tokens/src/components/denhaag/card-as-link.tokens.json',
   'card-authentication': '../../../proprietary/tokens/src/components/denhaag/card-authentication.tokens.json',
   'card-group': '../../../proprietary/tokens/src/components/denhaag/card-group.tokens.json',
   'card-news': '../../../proprietary/tokens/src/components/denhaag/card-news.tokens.json',
