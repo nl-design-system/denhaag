@@ -82,7 +82,7 @@ export const Alert = ({ id, title, text, variant, action, close, supportIcon, cl
           <div>{text}</div>
         </div>
         {action && (
-          <Button type="button" onClick={() => action.onClick()}>
+          <Button purpose="primary" type="button" onClick={() => action.onClick()}>
             {action.buttonText}
           </Button>
         )}

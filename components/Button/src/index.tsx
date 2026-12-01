@@ -1,4 +1,3 @@
-import './index.scss';
+import '@nl-design-system-candidate/button-css/button.css';
 
-export * from './Button';
-export * from './StatusButton';
+export * from '@nl-design-system-candidate/button-react';

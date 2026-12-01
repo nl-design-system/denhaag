@@ -30,10 +30,6 @@
     "directory": "components/Button"
   },
   "bugs": "https://github.com/nl-design-system/denhaag/issues",
-  "dependencies": {
-    "@gemeente-denhaag/icons": "workspace:*",
-    "clsx": "2.1.1"
-  },
   "peerDependencies": {
     "react": "18 || 19",
     "react-dom": "18 || 19"
@@ -42,5 +38,9 @@
   "publishConfig": {
     "access": "public",
     "provenance": true
+  },
+  "devDependencies": {
+    "@nl-design-system-candidate/button-css": "2.0.0",
+    "@nl-design-system-candidate/button-react": "1.1.0"
   }
 }

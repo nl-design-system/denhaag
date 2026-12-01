@@ -251,7 +251,7 @@ export const Header = ({
                   <Paragraph className="denhaag-sheet-title">{userprofileMenu.authorisedLoginLabel}</Paragraph>
                 )}
                 {logoutButton && (
-                  <Button icon={<LogOutIcon />} onClick={logoutButton.onLogoutClick}>
+                  <Button purpose="primary" iconStart={<LogOutIcon />} onClick={logoutButton.onLogoutClick}>
                     {logoutButton.label}
                   </Button>
                 )}
