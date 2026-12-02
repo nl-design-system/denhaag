@@ -24,9 +24,9 @@
 
   --nl-paragraph-color: var(--denhaag-alert-error-paragraph-color);
   --nl-heading-level-4-color: var(--denhaag-alert-error-title-color);
-  --denhaag-button-primary-action-background-color: var(--denhaag-alert-error-action-button-background-color);
-  --denhaag-button-primary-action-color: var(--denhaag-alert-error-action-button-color);
-  --denhaag-button-primary-action-hover-background-color: var(
+  --nl-button-primary-background-color: var(--denhaag-alert-error-action-button-background-color);
+  --nl-button-primary-color: var(--denhaag-alert-error-action-button-color);
+  --nl-button-primary-hover-background-color: var(
     --denhaag-alert-error-action-button-hover-background-color
   );
   --denhaag-icon-button-color: var(--denhaag-alert-error-close-icon-color);
@@ -46,7 +46,7 @@
   gap: var(--denhaag-alert-content-gap, 4px);
 }
 
-.denhaag-alert .denhaag-button {
+.denhaag-alert .nl-button {
   margin-block-start: 0;
 }
 
@@ -59,9 +59,9 @@
 
   --nl-paragraph-color: var(--denhaag-alert-info-paragraph-color);
   --nl-heading-level-4-color: var(--denhaag-alert-info-title-color);
-  --denhaag-button-primary-action-background-color: var(--denhaag-alert-info-action-button-background-color);
-  --denhaag-button-primary-action-color: var(--denhaag-alert-info-action-button-color);
-  --denhaag-button-primary-action-hover-background-color: var(
+  --nl-button-primary-background-color: var(--denhaag-alert-info-action-button-background-color);
+  --nl-button-primary-color: var(--denhaag-alert-info-action-button-color);
+  --nl-button-primary-hover-background-color: var(
     --denhaag-alert-info-action-button-hover-background-color
   );
   --denhaag-icon-button-color: var(--denhaag-alert-info-close-icon-color);
@@ -78,9 +78,9 @@
 
   --nl-paragraph-color: var(--denhaag-alert-success-paragraph-color);
   --nl-heading-level-4-color: var(--denhaag-alert-success-title-color);
-  --denhaag-button-primary-action-background-color: var(--denhaag-alert-success-action-button-background-color);
-  --denhaag-button-primary-action-color: var(--denhaag-alert-success-action-button-color);
-  --denhaag-button-primary-action-hover-background-color: var(
+  --nl-button-primary-background-color: var(--denhaag-alert-success-action-button-background-color);
+  --nl-button-primary-color: var(--denhaag-alert-success-action-button-color);
+  --nl-button-primary-hover-background-color: var(
     --denhaag-alert-success-action-button-hover-background-color
   );
   --denhaag-icon-button-color: var(--denhaag-alert-success-close-icon-color);
@@ -97,9 +97,9 @@
 
   --nl-paragraph-color: var(--denhaag-alert-warning-paragraph-color);
   --nl-heading-level-4-color: var(--denhaag-alert-warning-title-color);
-  --denhaag-button-primary-action-background-color: var(--denhaag-alert-warning-action-button-background-color);
-  --denhaag-button-primary-action-color: var(--denhaag-alert-warning-action-button-color);
-  --denhaag-button-primary-action-hover-background-color: var(
+  --nl-button-primary-background-color: var(--denhaag-alert-warning-action-button-background-color);
+  --nl-button-primary-color: var(--denhaag-alert-warning-action-button-color);
+  --nl-button-primary-hover-background-color: var(
     --denhaag-alert-warning-action-button-hover-background-color
   );
   --denhaag-icon-button-color: var(--denhaag-alert-warning-close-icon-color);

@@ -292,12 +292,12 @@ importers:
 
   components/CardAuthentication:
     dependencies:
-      '@gemeente-denhaag/button':
-        specifier: workspace:*
-        version: link:../Button
       '@gemeente-denhaag/button-group':
         specifier: workspace:*
         version: link:../ButtonGroup
+      '@gemeente-denhaag/button-link':
+        specifier: workspace:*
+        version: link:../ButtonLink
       '@gemeente-denhaag/card':
         specifier: workspace:*
         version: link:../Card
@@ -360,9 +360,9 @@ importers:
 
   components/CtaImageContent:
     dependencies:
-      '@gemeente-denhaag/button':
+      '@gemeente-denhaag/button-link':
         specifier: workspace:*
-        version: link:../Button
+        version: link:../ButtonLink
       '@gemeente-denhaag/icons':
         specifier: workspace:*
         version: link:../Icons
