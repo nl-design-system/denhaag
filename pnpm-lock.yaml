@@ -767,8 +767,6 @@ importers:
         specifier: 2.1.1
         version: 2.1.1
 
-  components/PageButtons: {}
-
   components/PageIndex:
     dependencies:
       '@gemeente-denhaag/heading':
@@ -1118,9 +1116,6 @@ importers:
       '@gemeente-denhaag/page-index':
         specifier: workspace:*
         version: link:../../components/PageIndex
-      '@gemeente-denhaag/pagebuttons':
-        specifier: workspace:*
-        version: link:../../components/PageButtons
       '@gemeente-denhaag/pagination':
         specifier: workspace:*
         version: link:../../components/Pagination
@@ -1533,9 +1528,6 @@ importers:
       '@gemeente-denhaag/page-index':
         specifier: workspace:*
         version: link:../../components/PageIndex
-      '@gemeente-denhaag/pagebuttons':
-        specifier: workspace:*
-        version: link:../../components/PageButtons
       '@gemeente-denhaag/pagination':
         specifier: workspace:*
         version: link:../../components/Pagination

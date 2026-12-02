@@ -9,7 +9,6 @@
 "@gemeente-denhaag/card-authentication": patch
 "@gemeente-denhaag/cta-image-content": patch
 "@gemeente-denhaag/hero": patch
-"@gemeente-denhaag/pagebuttons": patch
 "@gemeente-denhaag/rich-text": patch
 "@gemeente-denhaag/components-css": major
 "@gemeente-denhaag/design-tokens": major
@@ -27,11 +26,12 @@ Breaking changes in `Button`:
 - De classnames zijn `nl-button*` in plaats van `denhaag-button*`.
 - `StatusButton` (en de types `StatusButtonProps`, `LoadingState` en `LoadingStateButtonLabels`) is verwijderd.
 - De Button CSS zit niet meer in `@gemeente-denhaag/components-css`.
+- `PageButtons` (`@gemeente-denhaag/pagebuttons`) is verwijderd, inclusief de CSS in `@gemeente-denhaag/components-css` en de `denhaag.page-buttons.*` tokens. Gebruik `Button` en `ButtonLink`.
 
 Componenten die de oude `denhaag-button` classes gebruikten:
 
 - `CardAuthentication` en `CtaImageContent` gebruiken voor links nu `ButtonLink` (`@gemeente-denhaag/button-link`).
-- De styling in `Alert`, `AnchorNavigation`, `Hero`, `PageButtons` en `RichText` verwijst nu naar `.nl-button` / `.utrecht-button-link` en de `--nl-button-*` variabelen.
+- De styling in `Alert`, `AnchorNavigation`, `Hero` en `RichText` verwijst nu naar `.nl-button` / `.utrecht-button-link` en de `--nl-button-*` variabelen.
 
 Design tokens:
 
