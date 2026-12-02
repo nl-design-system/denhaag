@@ -1,5 +1,12 @@
 # @gemeente-denhaag/card-group
 
+## 2.1.7
+
+### Patch Changes
+
+- Updated dependencies [a931e64]
+  - @gemeente-denhaag/card-authentication@2.1.7
+
 ## 2.1.6
 
 ### Patch Changes

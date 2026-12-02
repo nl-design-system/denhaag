@@ -1,5 +1,12 @@
 # @gemeente-denhaag/dotindicator
 
+## 3.1.5
+
+### Patch Changes
+
+- Updated dependencies [a931e64]
+  - @gemeente-denhaag/button@4.0.0
+
 ## 3.1.4
 
 ### Patch Changes
