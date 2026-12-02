@@ -1,5 +1,12 @@
 # @gemeente-denhaag/open-forms
 
+## 2.6.4
+
+### Patch Changes
+
+- Updated dependencies [a931e64]
+  - @gemeente-denhaag/design-tokens@2.0.0
+
 ## 2.6.3
 
 ### Patch Changes

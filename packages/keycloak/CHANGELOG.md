@@ -1,5 +1,13 @@
 # @gemeente-denhaag/keycloak
 
+## 3.2.9
+
+### Patch Changes
+
+- Updated dependencies [a931e64]
+  - @gemeente-denhaag/components-css@5.0.0
+  - @gemeente-denhaag/design-tokens@2.0.0
+
 ## 3.2.8
 
 ### Patch Changes

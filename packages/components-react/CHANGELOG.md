@@ -1,5 +1,19 @@
 # @gemeente-denhaag/components-react
 
+## 5.1.13
+
+### Patch Changes
+
+- Updated dependencies [a931e64]
+  - @gemeente-denhaag/button@4.0.0
+  - @gemeente-denhaag/alert@4.1.6
+  - @gemeente-denhaag/header@5.1.3
+  - @gemeente-denhaag/menu@4.4.2
+  - @gemeente-denhaag/action@4.4.5
+  - @gemeente-denhaag/process-steps@4.3.5
+  - @gemeente-denhaag/card-group@2.1.7
+  - @gemeente-denhaag/contact-timeline@4.1.6
+
 ## 5.1.12
 
 ### Patch Changes

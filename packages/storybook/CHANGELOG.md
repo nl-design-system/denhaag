@@ -1,5 +1,28 @@
 # @gemeente-denhaag/storybook
 
+## 6.2.3
+
+### Patch Changes
+
+- Updated dependencies [a931e64]
+  - @gemeente-denhaag/button@4.0.0
+  - @gemeente-denhaag/alert@4.1.6
+  - @gemeente-denhaag/file-upload@1.1.6
+  - @gemeente-denhaag/header@5.1.3
+  - @gemeente-denhaag/menu@4.4.2
+  - @gemeente-denhaag/modal@3.2.1
+  - @gemeente-denhaag/anchor-navigation@2.1.5
+  - @gemeente-denhaag/card-authentication@2.1.7
+  - @gemeente-denhaag/cta-image-content@3.2.1
+  - @gemeente-denhaag/hero@4.3.1
+  - @gemeente-denhaag/rich-text@5.1.3
+  - @gemeente-denhaag/design-tokens@2.0.0
+  - @gemeente-denhaag/action@4.4.5
+  - @gemeente-denhaag/dotindicator@3.1.5
+  - @gemeente-denhaag/process-steps@4.3.5
+  - @gemeente-denhaag/card-group@2.1.7
+  - @gemeente-denhaag/contact-timeline@4.1.6
+
 ## 6.2.2
 
 ### Patch Changes
