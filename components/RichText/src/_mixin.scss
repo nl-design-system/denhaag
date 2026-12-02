@@ -23,7 +23,7 @@
     --nl-heading-level-1-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .nl-heading--level-1:has(+ .denhaag-button) {
+  .nl-heading--level-1:has(+ .nl-button) {
     --nl-heading-level-1-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
@@ -101,7 +101,7 @@
     --nl-heading-level-2-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .nl-heading--level-2:has(+ .denhaag-button) {
+  .nl-heading--level-2:has(+ .nl-button) {
     --nl-heading-level-2-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -187,7 +187,7 @@
     --nl-heading-level-3-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .nl-heading--level-3:has(+ .denhaag-button) {
+  .nl-heading--level-3:has(+ .nl-button) {
     --nl-heading-level-3-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -273,7 +273,7 @@
     --nl-heading-level-4-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .nl-heading--level-4:has(+ .denhaag-button) {
+  .nl-heading--level-4:has(+ .nl-button) {
     --nl-heading-level-4-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -359,7 +359,7 @@
     --nl-heading-level-5-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .nl-heading--level-5:has(+ .denhaag-button) {
+  .nl-heading--level-5:has(+ .nl-button) {
     --nl-heading-level-5-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -441,7 +441,7 @@
     --nl-heading-level-6-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .nl-heading--level-6:has(+ .denhaag-button) {
+  .nl-heading--level-6:has(+ .nl-button) {
     --nl-heading-level-6-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -543,7 +543,7 @@
     --denhaag-accordion-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-accordion:has(+ .denhaag-button) {
+  .denhaag-accordion:has(+ .nl-button) {
     --denhaag-accordion-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -641,7 +641,7 @@
     --denhaag-alert-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-alert:has(+ .denhaag-button) {
+  .denhaag-alert:has(+ .nl-button) {
     --denhaag-alert-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
@@ -739,7 +739,7 @@
     --denhaag-badge-list-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-badge-list:has(+ .denhaag-button) {
+  .denhaag-badge-list:has(+ .nl-button) {
     --denhaag-badge-list-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -829,7 +829,7 @@
     --denhaag-blockquote-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-blockquote:has(+ .denhaag-button) {
+  .denhaag-blockquote:has(+ .nl-button) {
     --denhaag-blockquote-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
@@ -927,7 +927,7 @@
     --denhaag-breadcrumb-nav-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-breadcrumb-nav:has(+ .denhaag-button) {
+  .denhaag-breadcrumb-nav:has(+ .nl-button) {
     --denhaag-breadcrumb-nav-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
@@ -988,93 +988,93 @@
   }
 }
 
-@mixin denhaag-button {
-  .denhaag-button:first-child {
-    --denhaag-button-margin-block-start: 0;
+@mixin nl-button {
+  .nl-button:first-child {
+    margin-block-start: 0;
   }
 
-  .denhaag-button:has(+ .nl-heading--level-2) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
+  .nl-button:has(+ .nl-heading--level-2) {
+    margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-button:has(+ .nl-heading--level-3) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
+  .nl-button:has(+ .nl-heading--level-3) {
+    margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-button:has(+ .nl-heading--level-4) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
+  .nl-button:has(+ .nl-heading--level-4) {
+    margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-button:has(+ .nl-heading--level-5) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
+  .nl-button:has(+ .nl-heading--level-5) {
+    margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-button:has(+ .nl-heading--level-6) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
+  .nl-button:has(+ .nl-heading--level-6) {
+    margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-accordion) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
+  .nl-button:has(+ .denhaag-accordion) {
+    margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-alert) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
+  .nl-button:has(+ .denhaag-alert) {
+    margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-badge-list) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
+  .nl-button:has(+ .denhaag-badge-list) {
+    margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-blockquote) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
+  .nl-button:has(+ .denhaag-blockquote) {
+    margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-button) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
+  .nl-button:has(+ .nl-button) {
+    margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-button-group) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
+  .nl-button:has(+ .denhaag-button-group) {
+    margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-data-list) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
+  .nl-button:has(+ .denhaag-data-list) {
+    margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-figure) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
+  .nl-button:has(+ .denhaag-figure) {
+    margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-img) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
+  .nl-button:has(+ .denhaag-img) {
+    margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-button:has(+ .nl-link) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
+  .nl-button:has(+ .nl-link) {
+    margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-ordered-list) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
+  .nl-button:has(+ .denhaag-ordered-list) {
+    margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
-  .denhaag-button:has(+ .nl-paragraph) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
+  .nl-button:has(+ .nl-paragraph) {
+    margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-separator) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
+  .nl-button:has(+ .denhaag-separator) {
+    margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-sidenav) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
+  .nl-button:has(+ .denhaag-sidenav) {
+    margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-table) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
+  .nl-button:has(+ .denhaag-table) {
+    margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
-  .denhaag-button:has(+ .denhaag-unordered-list) {
-    --denhaag-button-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
+  .nl-button:has(+ .denhaag-unordered-list) {
+    margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 }
 
@@ -1119,7 +1119,7 @@
     --denhaag-button-group-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-button-group:has(+ .denhaag-button) {
+  .denhaag-button-group:has(+ .nl-button) {
     --denhaag-button-group-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
@@ -1209,7 +1209,7 @@
     --denhaag-data-list-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-data-list:has(+ .denhaag-button) {
+  .denhaag-data-list:has(+ .nl-button) {
     --denhaag-data-list-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -1303,7 +1303,7 @@
     --denhaag-figure-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-figure:has(+ .denhaag-button) {
+  .denhaag-figure:has(+ .nl-button) {
     --denhaag-figure-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -1393,7 +1393,7 @@
     --denhaag-form-field-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-form-field:has(+ .denhaag-button) {
+  .denhaag-form-field:has(+ .nl-button) {
     --denhaag-form-field-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -1557,7 +1557,7 @@
     --denhaag-img-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-img:has(+ .denhaag-button) {
+  .denhaag-img:has(+ .nl-button) {
     --denhaag-img-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -1647,7 +1647,7 @@
     --nl-link-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .nl-link:has(+ .denhaag-button) {
+  .nl-link:has(+ .nl-button) {
     --nl-link-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -1737,7 +1737,7 @@
     --denhaag-ordered-list-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-ordered-list:has(+ .denhaag-button) {
+  .denhaag-ordered-list:has(+ .nl-button) {
     --denhaag-ordered-list-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -1827,7 +1827,7 @@
     --denhaag-pagination-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-pagination:has(+ .denhaag-button) {
+  .denhaag-pagination:has(+ .nl-button) {
     --denhaag-pagination-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
@@ -1913,7 +1913,7 @@
     --nl-paragraph-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .nl-paragraph:has(+ .denhaag-button) {
+  .nl-paragraph:has(+ .nl-button) {
     --nl-paragraph-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -2021,7 +2021,7 @@
     --denhaag-separator-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-separator:has(+ .denhaag-button) {
+  .denhaag-separator:has(+ .nl-button) {
     --denhaag-separator-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
@@ -2119,7 +2119,7 @@
     --denhaag-sidenav-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
-  .denhaag-sidenav:has(+ .denhaag-button) {
+  .denhaag-sidenav:has(+ .nl-button) {
     --denhaag-sidenav-margin-block-end: var(--denhaag-rich-text-stranger-margin-block-end);
   }
 
@@ -2235,7 +2235,7 @@
     --denhaag-table-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-table:has(+ .denhaag-button) {
+  .denhaag-table:has(+ .nl-button) {
     --denhaag-table-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 
@@ -2353,7 +2353,7 @@
     --denhaag-unordered-list-margin-block-end: var(--denhaag-rich-text-acquaintance-margin-block-end);
   }
 
-  .denhaag-unordered-list:has(+ .denhaag-button) {
+  .denhaag-unordered-list:has(+ .nl-button) {
     --denhaag-unordered-list-margin-block-end: var(--denhaag-rich-text-friend-margin-block-end);
   }
 

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Meta, StoryObj } from '@storybook/react-vite';
-import '@gemeente-denhaag/button';
+import { Button } from '@gemeente-denhaag/button';
+import { ButtonLink } from '@gemeente-denhaag/button-link';
 import '@gemeente-denhaag/pagebuttons';
 
 import '../../../../components/PageButtons/src/stories.js';
@@ -23,28 +24,35 @@ export const Default: Story = {
   render: () => (
     <div className="denhaag-page-buttons">
       <div>
-        <button className="denhaag-button denhaag-share-button denhaag-page-buttons__outline-dark-action">
-          <svg
-            className="denhaag-page-buttons__outline-dark-action__icon"
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="20"
-            viewBox="0 0 16 21"
-            fill="none"
-          >
-            <path
-              d="M7.29289 0.792893C7.68342 0.402369 8.31658 0.402369 8.70711 0.792893L11.7071 3.79289C12.0976 4.18342 12.0976 4.81658 11.7071 5.20711C11.3166 5.59763 10.6834 5.59763 10.2929 5.20711L9 3.91421V13.5C9 14.0523 8.55228 14.5 8 14.5C7.44772 14.5 7 14.0523 7 13.5V3.91421L5.70711 5.20711C5.31658 5.59763 4.68342 5.59763 4.29289 5.20711C3.90237 4.81658 3.90237 4.18342 4.29289 3.79289L7.29289 0.792893ZM0 9.5C0 8.39543 0.895431 7.5 2 7.5H4C4.55228 7.5 5 7.94772 5 8.5C5 9.05228 4.55228 9.5 4 9.5H2V18.5H14V9.5H12C11.4477 9.5 11 9.05228 11 8.5C11 7.94772 11.4477 7.5 12 7.5H14C15.1046 7.5 16 8.39543 16 9.5V18.5C16 19.6046 15.1046 20.5 14 20.5H2C0.895431 20.5 0 19.6046 0 18.5V9.5Z"
-              fill="currentColor"
-            />
-          </svg>
+        <Button
+          purpose="secondary"
+          className="denhaag-share-button denhaag-page-buttons__outline-dark-action"
+          iconStart={
+            <svg
+              className="denhaag-page-buttons__outline-dark-action__icon"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="20"
+              viewBox="0 0 16 21"
+              fill="none"
+            >
+              <path
+                d="M7.29289 0.792893C7.68342 0.402369 8.31658 0.402369 8.70711 0.792893L11.7071 3.79289C12.0976 4.18342 12.0976 4.81658 11.7071 5.20711C11.3166 5.59763 10.6834 5.59763 10.2929 5.20711L9 3.91421V13.5C9 14.0523 8.55228 14.5 8 14.5C7.44772 14.5 7 14.0523 7 13.5V3.91421L5.70711 5.20711C5.31658 5.59763 4.68342 5.59763 4.29289 5.20711C3.90237 4.81658 3.90237 4.18342 4.29289 3.79289L7.29289 0.792893ZM0 9.5C0 8.39543 0.895431 7.5 2 7.5H4C4.55228 7.5 5 7.94772 5 8.5C5 9.05228 4.55228 9.5 4 9.5H2V18.5H14V9.5H12C11.4477 9.5 11 9.05228 11 8.5C11 7.94772 11.4477 7.5 12 7.5H14C15.1046 7.5 16 8.39543 16 9.5V18.5C16 19.6046 15.1046 20.5 14 20.5H2C0.895431 20.5 0 19.6046 0 18.5V9.5Z"
+                fill="currentColor"
+              />
+            </svg>
+          }
+        >
           Delen
-        </button>
+        </Button>
       </div>
       <div className="denhaag-share-button__options">
-        <a
+        <ButtonLink
           href="https://twitter.com/messages/compose?recipient_id=XXXX"
           aria-label="Share this page on Twitter"
-          className="denhaag-button denhaag-share-button__option"
+          appearance="secondary-action-button"
+          className="denhaag-share-button__option"
         >
           <svg
             className="denhaag-share-button__option__icon"
@@ -59,11 +67,12 @@ export const Default: Story = {
               fill="currentColor"
             />
           </svg>
-        </a>
-        <a
+        </ButtonLink>
+        <ButtonLink
           href="http://www.facebook.com/sharer.php?u=XXXX&t=XXXX"
           aria-label="Share this page on Facebook"
-          className="denhaag-button denhaag-share-button__option"
+          appearance="secondary-action-button"
+          className="denhaag-share-button__option"
         >
           <svg
             className="denhaag-share-button__option__icon"
@@ -78,11 +87,12 @@ export const Default: Story = {
               fill="currentColor"
             />
           </svg>
-        </a>
-        <a
+        </ButtonLink>
+        <ButtonLink
           href="https://twitter.com/messages/compose?recipient_id=XXXX"
           aria-label="Share this page on Twitter"
-          className="denhaag-button denhaag-share-button__option"
+          appearance="secondary-action-button"
+          className="denhaag-share-button__option"
         >
           <svg
             className="denhaag-share-button__option__icon"
@@ -97,11 +107,12 @@ export const Default: Story = {
               fill="currentColor"
             />
           </svg>
-        </a>
-        <a
+        </ButtonLink>
+        <ButtonLink
           href="https://twitter.com/messages/compose?recipient_id=XXXX"
           aria-label="Share this page on Twitter"
-          className="denhaag-button denhaag-share-button__option"
+          appearance="secondary-action-button"
+          className="denhaag-share-button__option"
         >
           <svg
             className="denhaag-share-button__option__icon"
@@ -116,7 +127,7 @@ export const Default: Story = {
               fill="currentColor"
             />
           </svg>
-        </a>
+        </ButtonLink>
       </div>
     </div>
   ),

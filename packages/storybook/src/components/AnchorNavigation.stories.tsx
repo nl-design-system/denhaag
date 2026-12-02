@@ -1,6 +1,8 @@
 import React from 'react';
 import { Meta, StoryObj } from '@storybook/react-vite';
 import '@gemeente-denhaag/anchor-navigation';
+import { Button } from '@gemeente-denhaag/button';
+import { ArrowRightIcon } from '@gemeente-denhaag/icons';
 import readme from '../../../../components/AnchorNavigation/README.md?raw';
 
 const meta = {
@@ -58,22 +60,9 @@ export const Default: Story = {
           </li>
         </ol>
       </nav>
-      <button className="denhaag-button denhaag-button--start-icon">
-        <span className="denhaag-button__icon">
-          <svg
-            width="1em"
-            height="1em"
-            viewBox="0 0 24 24"
-            xmlns="http://www.w3.org/2000/svg"
-            className="denhaag-icon"
-            focusable="false"
-            aria-hidden="true"
-          >
-            <path d="M12.293 5.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L16.586 13H5a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"></path>
-          </svg>
-        </span>
+      <Button purpose="primary" iconStart={<ArrowRightIcon />}>
         Direct aanvragen
-      </button>
+      </Button>
     </>
   ),
 };
@@ -115,22 +104,9 @@ export const Hover: Story = {
           </li>
         </ol>
       </nav>
-      <button className="denhaag-button denhaag-button--start-icon">
-        <span className="denhaag-button__icon">
-          <svg
-            width="1em"
-            height="1em"
-            viewBox="0 0 24 24"
-            xmlns="http://www.w3.org/2000/svg"
-            className="denhaag-icon"
-            focusable="false"
-            aria-hidden="true"
-          >
-            <path d="M12.293 5.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L16.586 13H5a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"></path>
-          </svg>
-        </span>
+      <Button purpose="primary" iconStart={<ArrowRightIcon />}>
         Direct aanvragen
-      </button>
+      </Button>
     </>
   ),
 };
@@ -172,22 +148,9 @@ export const Focus: Story = {
           </li>
         </ol>
       </nav>
-      <button className="denhaag-button denhaag-button--start-icon">
-        <span className="denhaag-button__icon">
-          <svg
-            width="1em"
-            height="1em"
-            viewBox="0 0 24 24"
-            xmlns="http://www.w3.org/2000/svg"
-            className="denhaag-icon"
-            focusable="false"
-            aria-hidden="true"
-          >
-            <path d="M12.293 5.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L16.586 13H5a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"></path>
-          </svg>
-        </span>
+      <Button purpose="primary" iconStart={<ArrowRightIcon />}>
         Direct aanvragen
-      </button>
+      </Button>
     </>
   ),
 };

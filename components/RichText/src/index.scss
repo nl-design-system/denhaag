@@ -2,18 +2,20 @@
 
 .denhaag-rich-text {
   --denhaag-space-around: 1;
+  @include nl-button;
   @include nl-heading--level-1;
   @include nl-heading--level-2;
   @include nl-heading--level-3;
   @include nl-heading--level-4;
   @include nl-heading--level-5;
   @include nl-heading--level-6;
+  @include nl-link;
+  @include nl-paragraph;
   @include denhaag-accordion;
   @include denhaag-alert;
   @include denhaag-badge-list;
   @include denhaag-blockquote;
   @include denhaag-breadcrumb-nav;
-  @include denhaag-button;
   @include denhaag-button-group;
   @include denhaag-data-list;
   @include denhaag-figure;
@@ -22,10 +24,8 @@
   @include denhaag-form-field-error-message;
   @include denhaag-form-label;
   @include denhaag-img;
-  @include nl-link;
   @include denhaag-ordered-list;
   @include denhaag-pagination;
-  @include nl-paragraph;
   @include denhaag-select;
   @include denhaag-separator;
   @include denhaag-sidenav;

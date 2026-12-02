@@ -48,7 +48,7 @@
 }
 
 .denhaag-hero--theme-page {
-  --denhaag-hero-background-color: var(--denhaag-button-primary-action-hover-background-color);
+  --denhaag-hero-background-color: var(--nl-button-primary-hover-background-color);
   --denhaag-hero-content-column-start: var(--denhaag-hero-theme-page-content-column-start);
   --denhaag-hero-content-column-end: var(--denhaag-hero-theme-page-content-column-end);
   --denhaag-hero-content-padding-block: var(--denhaag-hero-theme-page-content-padding-block);
@@ -112,7 +112,7 @@
   padding-block-end: var(--denhaag-hero-theme-page-text-padding-block-end);
 }
 
-.denhaag-hero--theme-page .denhaag-button {
+.denhaag-hero--theme-page .nl-button {
   z-index: 5;
 }
 

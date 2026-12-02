@@ -2,13 +2,13 @@
   "nl": {
     "skip-link": {
       "background-color": {
-        "value": "{denhaag.button.secondary-action.background-color}"
+        "value": "{basis.color.default.bg-default}"
       },
       "color": {
-        "value": "{denhaag.button.secondary-action.color}"
+        "value": "{basis.color.action-1.color-default}"
       },
       "font-size": {
-        "value": "{denhaag.button.font-size}"
+        "value": "{basis.text.font-size.md}"
       },
       "line-height": {
         "value": "{}"
@@ -20,10 +20,10 @@
         "value": "{}"
       },
       "padding-block": {
-        "value": "{denhaag.button.padding-block}"
+        "value": "{basis.space.block.md}"
       },
       "padding-inline": {
-        "value": "{denhaag.button.padding-inline}"
+        "value": "{basis.space.inline.xl}"
       },
       "text-decoration-thickness": {},
       "text-underline-offset": {}

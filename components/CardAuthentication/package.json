@@ -32,7 +32,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@gemeente-denhaag/button": "workspace:*",
+    "@gemeente-denhaag/button-link": "workspace:*",
     "@gemeente-denhaag/button-group": "workspace:*",
     "@gemeente-denhaag/card": "workspace:*",
     "@gemeente-denhaag/link": "workspace:*"
