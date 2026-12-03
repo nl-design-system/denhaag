@@ -40,7 +40,15 @@ const meta: Meta<typeof TaskWrapper> = {
 
 export default meta;
 
-const decorators: typeof meta.decorators = [
+const wideDecorators: typeof meta.decorators = [
+  (Story) => (
+    <div style={{ maxWidth: '800px' }}>
+      <Story />
+    </div>
+  ),
+];
+
+const narrowDecorators: typeof meta.decorators = [
   (Story) => (
     <div style={{ maxWidth: '360px' }}>
       <Story />
@@ -67,10 +75,10 @@ export const Default: Story = {
     headingLevel: 2,
     href: '#',
   },
-  decorators,
+  decorators: narrowDecorators,
 };
 
-export const WithStatusAndAction: Story = {
+export const WithStatusAndActionOnWideScreen: Story = {
   args: {
     ...Default.args,
     status: <DataBadge status="neutral">Nieuw</DataBadge>,
@@ -83,5 +91,5 @@ export const WithStatusAndAction: Story = {
 
     headingLevel: 4,
   },
-  decorators,
+  decorators: wideDecorators,
 };
