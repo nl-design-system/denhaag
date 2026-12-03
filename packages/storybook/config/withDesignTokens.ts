@@ -84,6 +84,7 @@ const tokenDefinitionPaths: Record<string, string | string[]> = {
   'step-marker': '../../../proprietary/tokens/src/components/denhaag/step-marker.tokens.json',
   table: '../../../proprietary/tokens/src/components/denhaag/table.tokens.json',
   tabs: '../../../proprietary/tokens/src/components/denhaag/tabs.tokens.json',
+  'task-wrapper': '../../../proprietary/tokens/src/components/denhaag/task-wrapper.tokens.json',
   'text-input': '../../../proprietary/tokens/src/components/utrecht/text-input.tokens.json',
   textarea: '../../../proprietary/tokens/src/components/utrecht/textarea.tokens.json',
   'unordered-list': '../../../proprietary/tokens/src/components/denhaag/unordered-list.tokens.json',
