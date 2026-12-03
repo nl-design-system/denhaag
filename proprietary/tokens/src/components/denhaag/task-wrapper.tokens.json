@@ -14,7 +14,7 @@
         "value": "{basis.border-width.md}"
       },
       "border-radius": {
-        "value": "3px"
+        "value": "{basis.border-radius.md}"
       },
       "padding-block-start": {
         "value": "{basis.space.none}"
