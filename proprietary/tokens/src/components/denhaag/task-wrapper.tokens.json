@@ -30,19 +30,19 @@
       },
       "header": {
         "padding-block-start": {
-          "value": "{basis.space.block.3xl}"
+          "value": "{basis.space.block.xl}"
         },
         "padding-block-end": {
-          "value": "{basis.space.block.3xl}"
+          "value": "{basis.space.block.xl}"
         },
         "padding-inline-start": {
-          "value": "{basis.space.inline.3xl}"
+          "value": "{basis.space.inline.xl}"
         },
         "padding-inline-end": {
-          "value": "{basis.space.inline.3xl}"
+          "value": "{basis.space.inline.xl}"
         },
         "row-gap": {
-          "value": "{basis.space.row.sm}"
+          "value": "{basis.space.row.md}"
         }
       },
       "body": {
