@@ -7,4 +7,4 @@ Style Open Forms content variants with matching backgrounds, text colors and ico
 
 Define the content variants' inline padding in the theme tokens.
 
-Use the H2 font size for the form title on mobile while retaining its H1 heading level.
+Use the H2 font size for H1 headings on Open Forms pages at widths up to 768px, retaining their H1 heading level.

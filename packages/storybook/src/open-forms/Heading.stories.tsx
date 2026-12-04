@@ -11,8 +11,11 @@ import '@gemeente-denhaag/open-forms/dist/index.css';
 
 type HeadingLevel = 1 | 2 | 3 | 4 | 5 | 6;
 
-const OpenFormsHeading = ({ level, children }: { level: HeadingLevel; children: React.ReactNode }) =>
-  React.createElement(`h${level}`, { className: `utrecht-heading-${level}` }, children);
+const OpenFormsHeading = ({ level, children }: { level: HeadingLevel; children: React.ReactNode }) => (
+  <div className="utrecht-page">
+    {React.createElement(`h${level}`, { className: `utrecht-heading-${level}` }, children)}
+  </div>
+);
 
 const meta = {
   title: 'Open Formulieren/Heading',
@@ -45,7 +48,7 @@ const meta = {
     docs: {
       description: {
         component:
-          'Kopteksten met de Utrecht-headingklassen die Open Formulieren gebruikt, de SDK-styling en het lokale Den Haag-thema. Het niveau bepaalt zowel het HTML-element als de bijbehorende styling.',
+          'Headings used on Open Forms pages. At widths up to 768px, H1 uses the H2 font size while remaining an H1. Compare Desktop and Mobile, or change the level and text in Controls.',
       },
     },
   },
@@ -61,7 +64,15 @@ export const Level4: Story = { args: { level: 4 } };
 export const Level5: Story = { args: { level: 5 } };
 export const Level6: Story = { args: { level: 6 } };
 
+export const Desktop: Story = {
+  args: { level: 1 },
+  globals: {
+    viewport: { value: 'desktop', isRotated: false },
+  },
+};
+
 export const Mobile: Story = {
+  args: { level: 1 },
   globals: {
     viewport: { value: 'mobile2', isRotated: false },
   },
