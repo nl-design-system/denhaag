@@ -1,0 +1,8 @@
+.openforms-page-header {
+  background-color: var(--of-page-header-bg);
+
+  // Keep the reused Den Haag header in normal flow inside the Open Forms wrapper.
+  .denhaag-header {
+    position: static;
+  }
+}
