@@ -2,7 +2,8 @@ import React from 'react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Header } from '@gemeente-denhaag/header';
 import tokensDefinition from '../../../../proprietary/tokens/src/components/openforms/page-header.tokens.json';
-import './styles';
+import '@open-formulieren/sdk/styles.css';
+import '@gemeente-denhaag/open-forms/dist/index.css';
 
 const meta = {
   title: 'Open Formulieren/Header',
@@ -14,7 +15,7 @@ const meta = {
     docs: {
       description: {
         component:
-          'De bestaande Den Haag-header met de Open Formulieren-SDK-styling en het lokale Den Haag-thema voor Open Formulieren. Dit voorbeeld toont de formulierheader met het gemeentelogo; menu’s kunnen via de Header-props worden toegevoegd.',
+          'The Den Haag Header inside an Open Forms wrapper, using the local Open Forms theme. Navigation can be configured through the Header props.',
       },
     },
   },

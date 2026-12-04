@@ -4,7 +4,8 @@ import { Controls, Description, Primary, Stories } from '@storybook/addon-docs/b
 import AppDisplay from '@open-formulieren/sdk/components/AppDisplay.js';
 import Card from '@open-formulieren/sdk/components/Card.js';
 import Body from '@open-formulieren/sdk/components/Body.js';
-import './styles';
+import '@open-formulieren/sdk/styles.css';
+import '@gemeente-denhaag/open-forms/dist/index.css';
 
 const FormTitlePreview = ({ title }: { title: string }) => (
   <div className="utrecht-page">

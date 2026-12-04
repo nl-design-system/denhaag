@@ -6,7 +6,8 @@ import heading2Tokens from '../../../../proprietary/tokens/src/components/utrech
 import heading3Tokens from '../../../../proprietary/tokens/src/components/utrecht/heading-3.tokens.json';
 import heading4Tokens from '../../../../proprietary/tokens/src/components/utrecht/heading-4.tokens.json';
 import heading5Tokens from '../../../../proprietary/tokens/src/components/utrecht/heading-5.tokens.json';
-import './styles';
+import '@open-formulieren/sdk/styles.css';
+import '@gemeente-denhaag/open-forms/dist/index.css';
 
 type HeadingLevel = 1 | 2 | 3 | 4 | 5 | 6;
 
