@@ -3,7 +3,8 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import Fieldset from '@open-formulieren/formio-renderer/components/forms/Fieldset.js';
 import { SingleFormioComponent } from './StoryUtil';
 import '@open-formulieren/formio-renderer/formio-renderer.css';
-import './styles';
+import '@open-formulieren/sdk/styles.css';
+import '@gemeente-denhaag/open-forms/dist/index.css';
 
 type GroupHeaderProps = {
   label: string;
