@@ -51,23 +51,25 @@
   overflow: visible !important;
   background: none;
 
-  // Large block for the Clip
+  // Large block for the Clip. It starts at the outer top edge of the
+  // card (on top of the border, which is thicker than 1px) and is 16px high.
   &::before {
     content: "";
     position: absolute;
-    top: 0;
+    top: calc(-1 * var(--denhaag-card-as-link-border-width));
     left: 30%;
     width: 40%;
-    height: 8px;
+    height: 16px;
     background: var(--denhaag-card-as-link-decoration-clip-color);
-    border-radius: 4px 4px 0 0;
+    border-radius: 4px;
   }
 
-  // Small block for the Clip
+  // Small block for the Clip. Pokes 4px above the outer top edge of the
+  // card. The lower 4px overlaps the large block (same color).
   &::after {
     content: "";
     position: absolute;
-    top: -8px;
+    top: calc(-1 * var(--denhaag-card-as-link-border-width) - 4px);
     left: 42%;
     width: 16%;
     height: 8px;

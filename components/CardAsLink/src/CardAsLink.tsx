@@ -14,16 +14,14 @@ import Header from './CardAsLinkHeader';
 import Body from './CardAsLinkBody';
 import Meta from './CardAsLinkMetadata';
 
-export type CardAsLinkAppearance = 'default' | 'archived';
-
-/** Which color theme/layout the card uses */
-export type CardAsLinkVariant = 'default' | 'case' | 'case-extended' | 'plan' | 'product' | 'list';
+/** Which form the card has. Matches the "Appearance" property in the NLDS Figma file */
+export type CardAsLinkAppearance = 'default' | 'case' | 'plan' | 'product' | 'task';
 
 /** Allow real heading levels, never h1 (that belongs to the page itself) */
 export type CardAsLinkHeadingLevel = 2 | 3 | 4 | 5 | 6;
 
 export interface CardAsLinkProps {
-  /** Small line of text above the heading/label, e.g. a status ("Pre-heading" in NLDS terms — not to be confused with the Pre-header image slot) */
+  /** Small line of text above the heading/label, e.g. a status ("Pre-heading" in NLDS terms — not to be confused with the Pre-header slot) */
   preHeading?: ReactNode;
   /**
    * `title`: the card's main title. Always shown, as a heading or as a label. Kept as `string` (not `ReactNode`) because it
@@ -55,34 +53,40 @@ export interface CardAsLinkProps {
    */
   body?: ReactNode;
   href?: string;
+  /** Which form the card has. Matches the "Appearance" property in the NLDS Figma file */
   appearance?: CardAsLinkAppearance;
-  /** Which color theme/layout the card uses */
-  variant?: CardAsLinkVariant;
-  /** Only used when variant="default" — content shown in the pre-header slot, e.g. an <img> */
-  preHeaderImage?: ReactNode;
-  /** Only used when variant="case-extended" — content shown in the pre-header slot, e.g. a status badge */
-  preHeaderStatus?: ReactNode;
   /**
-   * Only used when variant="case-extended" — renders a DescriptionList in
-   * the Body instead of the subTitle description paragraph.
+   * `archived`: the grey state of a card, not a form of its own. Matches the
+   * "Archived" property in the NLDS Figma file. Only `case` and `plan` have
+   * archived styling.
+   */
+  archived?: boolean;
+  /**
+   * `preHeader`: content for the pre-header slot, e.g. an <img>, a status
+   * badge or (for `task`) a CheckedIcon. Not used by `case` and `plan`,
+   * where the pre-header already holds the decoration.
+   */
+  preHeader?: ReactNode;
+  /**
+   * `descriptionList`: renders a DescriptionList in the Body instead of the
+   * subTitle description paragraph.
    */
   descriptionList?: DescriptionListProps['items'];
   /**
-   * Only used when variant="case-extended" — the visible footer link text.
-   * Other variants show an icon-only link instead; case-extended shows
-   * this text where the other variants would show metadata/icon, and the
-   * "whole card is clickable" trick is attached to this link instead of
-   * the icon-only Action.
+   * `linkText`: the visible footer link text. Without it the footer shows
+   * metadata and an icon-only link. With it, this text takes the place of the
+   * metadata and the arrow icon, and the "whole card is clickable" trick is
+   * attached to this link instead of the icon-only Action.
    */
   linkText?: ReactNode;
   /** For projects that want to inject their own Link component (e.g. react-router) */
   Link?: ComponentType<AnchorHTMLAttributes<HTMLAnchorElement>>;
 }
 
-// Only variants that have a paper-fold decoration render <Decoration />.
-// The "default" variant has no fold — it will get a pre-header image slot
-// instead.
-const VARIANTS_WITH_DECORATION: CardAsLinkVariant[] = ['case', 'plan'];
+// Only appearances that have a paper-fold decoration render <Decoration />.
+// The other appearances have no fold — their pre-header holds the
+// `preHeader` content instead.
+const APPEARANCES_WITH_DECORATION: CardAsLinkAppearance[] = ['case', 'plan'];
 
 export const CardAsLink = ({
   preHeading,
@@ -94,17 +98,15 @@ export const CardAsLink = ({
   body,
   href,
   appearance = 'default',
-  variant = 'default',
-  preHeaderImage,
-  preHeaderStatus,
+  archived = false,
+  preHeader,
   descriptionList,
   linkText,
   Link = BasicLink,
 }: CardAsLinkProps) => {
-  const hasDecoration = VARIANTS_WITH_DECORATION.includes(variant);
-  const hasPreHeaderImage = variant === 'default' && Boolean(preHeaderImage);
-  const hasPreHeaderStatus = variant === 'case-extended' && Boolean(preHeaderStatus);
-  const isCaseExtended = variant === 'case-extended';
+  const hasDecoration = APPEARANCES_WITH_DECORATION.includes(appearance);
+  const hasPreHeader = !hasDecoration && Boolean(preHeader);
+  const hasLinkText = Boolean(linkText);
   const hasFooter = Boolean(metadata || href);
 
   const titleElement = headingLevel ? (
@@ -141,7 +143,7 @@ export const CardAsLink = ({
     ));
 
   return (
-    <Base appearance={appearance} variant={variant}>
+    <Base appearance={appearance} archived={archived}>
       <Header>
         {/*
           <hgroup> needs a real heading (h1–h6) inside it. Without
@@ -151,9 +153,9 @@ export const CardAsLink = ({
         {preHeading && headingLevel ? <hgroup>{headerContent}</hgroup> : headerContent}
       </Header>
       {/*
-        All Pre-header content (Decoration, Image, Status) comes AFTER
-        the Header in the DOM. A screen reader should always hear the
-        card's subject (the Heading) first, and we can't assume an image
+        All Pre-header content (the Decoration or the `preHeader` content)
+        comes AFTER the Header in the DOM. A screen reader should always hear
+        the card's subject (the Heading) first, and we can't assume an image
         is purely decorative, it may carry meaningful alt text. The
         Pre-header restores the usual visual position (above the
         Heading) via a fixed CSS `order: -1` in _pre-header.scss,
@@ -164,8 +166,7 @@ export const CardAsLink = ({
           <Decoration aria-hidden="true" />
         </PreHeader>
       )}
-      {hasPreHeaderImage && <PreHeader>{preHeaderImage}</PreHeader>}
-      {hasPreHeaderStatus && <PreHeader>{preHeaderStatus}</PreHeader>}
+      {hasPreHeader && <PreHeader>{preHeader}</PreHeader>}
       {/* `body` renders any content in the Body and takes priority over `descriptionList` and `subTitle`. */}
       {bodyContent && <Body>{bodyContent}</Body>}
       {hasFooter && (
@@ -182,7 +183,7 @@ export const CardAsLink = ({
           library, etc.).
         */}
           <Meta>
-            {isCaseExtended
+            {hasLinkText
               ? href && (
                   <Action href={href} Action={Link}>
                     {linkText}
@@ -191,7 +192,7 @@ export const CardAsLink = ({
               : metadata}
           </Meta>
           <div className="denhaag-card-as-link__link-icon">
-            {!isCaseExtended && href && (
+            {!hasLinkText && href && (
               <Action aria-label={title} href={href} Action={Link}>
                 <ArrowRightIcon className="denhaag-card-as-link__arrow" />
               </Action>

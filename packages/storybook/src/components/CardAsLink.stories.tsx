@@ -6,6 +6,7 @@ import { templateLocale } from '../templates/util';
 import { formatDate, longDateOptions } from '@gemeente-denhaag/utils';
 import React from 'react';
 import { Alert } from '@gemeente-denhaag/alert';
+import { CheckedIcon } from '@gemeente-denhaag/icons';
 import '@gemeente-denhaag/image';
 
 type Story = StoryObj<typeof meta>;
@@ -35,17 +36,13 @@ const meta: Meta<typeof CardAsLink> = {
     },
     appearance: {
       type: 'string',
-      options: [undefined, 'archived'],
+      options: ['default', 'case', 'plan', 'product', 'task'],
       control: {
         type: 'select',
       },
     },
-    variant: {
-      type: 'string',
-      options: ['default', 'case', 'case-extended', 'plan', 'product', 'list'],
-      control: {
-        type: 'select',
-      },
+    archived: {
+      type: 'boolean',
     },
   },
   parameters: {
@@ -73,7 +70,7 @@ export const Default: Story = {
     subTitle: 'This impressive paella is a perfect party dish and a fun meal to cook.',
     metadata: '',
     href: '#',
-    variant: 'default',
+    appearance: 'default',
     labelVisualLevel: 3,
   },
   decorators,
@@ -82,7 +79,7 @@ export const Default: Story = {
 export const DefaultWithImage: Story = {
   args: {
     ...Default.args,
-    preHeaderImage: (
+    preHeader: (
       <img
         className="denhaag-image__image"
         src="https://images.unsplash.com/photo-1562013042-abdaf4dc98b9?w=1290"
@@ -111,7 +108,7 @@ export const WithPreHeading: Story = {
 export const Case: Story = {
   args: {
     ...Default.args,
-    variant: 'case',
+    appearance: 'case',
     headingLevel: 2,
     subTitle: 'This impressive paella is a perfect party dish and a fun meal to cook.',
     href: '#',
@@ -156,7 +153,7 @@ export const CaseFocusVisible: Story = {
 };
 
 // The following Case sub-examples all use h3, one level below the base
-// Case story's h2, and all belong to the "case" variant — they previously
+// Case story's h2, and all belong to the "case" appearance — they previously
 // spread ...Default.args, which put them in the wrong section entirely.
 export const CaseWithHeadingLevel: Story = {
   args: {
@@ -189,7 +186,7 @@ export const CaseWithMetaData: Story = {
   decorators,
 };
 
-// Archived is a grey state of the Case variant, not its own color theme —
+// Archived is a grey state of the Case appearance, not its own color theme —
 // hence "CaseArchived", not a standalone "Archived". Real styling for this
 // only exists nested under --case (denhaag-card-as-link--case.denhaag-card-as-link--archived
 // in _base.scss).
@@ -197,7 +194,7 @@ export const CaseArchived: Story = {
   args: {
     ...Case.args,
     headingLevel: 3,
-    appearance: 'archived',
+    archived: true,
     metadata: 'VTH-TEST-2024-02437',
   },
   decorators,
@@ -241,7 +238,7 @@ export const Plan: Story = {
   args: {
     title: 'Mijn ontwikkelplan met zeer lange heading voor overflow',
     preHeading: 'Financiële hulpverlening',
-    variant: 'plan',
+    appearance: 'plan',
     headingLevel: 2,
     metadata: '1 maart 2026',
     href: '#',
@@ -279,18 +276,18 @@ export const PlanFocusVisible: Story = {
   },
 };
 
-// Archived is a grey state of the Plan variant, not its own color theme —
+// Archived is a grey state of the Plan appearance, not its own color theme —
 // same pattern as CaseArchived.
 export const PlanArchived: Story = {
   args: {
     ...Plan.args,
     headingLevel: 3,
-    appearance: 'archived',
+    archived: true,
   },
   decorators,
 };
 
-// Product is the simplest variant: no Decoration component at all, just a
+// Product is the simplest appearance: no Decoration component at all, just a
 // thick top border and square corners (no border-radius). It has no
 // hover/active-specific tokens in the kernteam proposal, so it relies on
 // the generic, bare hover/active/focus tokens that .denhaag-card-as-link
@@ -299,7 +296,7 @@ export const Product: Story = {
   args: {
     title: 'Parkeervergunning bewoners',
     subTitle: '34-FJT-23',
-    variant: 'product',
+    appearance: 'product',
     headingLevel: 2,
     metadata: '1 april 2026',
     href: '#',
@@ -337,13 +334,15 @@ export const ProductFocusVisible: Story = {
   },
 };
 
+// Not an appearance of its own: this is the default card with the
+// Pre-header, Body and Footer slots filled in by the consumer.
 export const CaseExtendedWithDescriptionListAndStatus: Story = {
   args: {
     title: 'Shrimp and Chorizo Paella',
     href: '#',
-    variant: 'case-extended',
+    appearance: 'default',
     headingLevel: 2,
-    preHeaderStatus: <Alert title="In behandeling" text="" variant="info" />,
+    preHeader: <Alert title="In behandeling" text="" variant="info" />,
     descriptionList: [
       { title: 'Ingediend op', detail: '22 januari 2026' },
       { title: 'Zaaknummer', detail: 'VTH-TEST-2024-02437' },
@@ -353,32 +352,75 @@ export const CaseExtendedWithDescriptionListAndStatus: Story = {
   decorators,
 };
 
-export const List: Story = {
+// Task has no `decorators` on purpose: without the 360px wrapper it is wide
+// and shows the one-row layout. The "Narrow" stories wrap it in 360px to show
+// the stacked layout (the card switches layout with a container query).
+export const Task: Story = {
   args: {
-    ...Default.args,
-    variant: 'list',
+    title: 'Taak',
+    metadata: '',
     href: '#',
+    appearance: 'task',
+    labelVisualLevel: 3,
   },
 };
 
-export const ListWithDate: Story = {
+export const TaskWithDate: Story = {
   args: {
-    ...Default.args,
-    variant: 'list',
+    ...Task.args,
     metadata: (
-      <time dateTime={new Date('2020-01-22').toISOString()}>
-        {formatDate({ dateTime: '2020-01-22', locale: templateLocale, format: longDateOptions })[0]}
+      <time dateTime={new Date('2023-09-28').toISOString()}>
+        {formatDate({ dateTime: '2023-09-28', locale: templateLocale, format: longDateOptions })[0]}
       </time>
     ),
-    href: '#',
   },
 };
 
-export const ListWithMetaData: Story = {
+export const TaskWithMetaData: Story = {
   args: {
-    ...Default.args,
-    variant: 'list',
+    ...Task.args,
     metadata: 'VTH-TEST-2024-02437',
-    href: '#',
+  },
+};
+
+export const TaskWithBody: Story = {
+  args: {
+    ...TaskWithDate.args,
+    subTitle: 'Upload je bewijs van inkomen.',
+  },
+};
+
+// A checked Task: the CheckedIcon is passed into the Pre-header slot via
+// `preHeader`, there is no separate "checked" prop.
+export const TaskChecked: Story = {
+  args: {
+    ...TaskWithDate.args,
+    preHeader: <CheckedIcon />,
+  },
+};
+
+export const TaskCheckedNarrow: Story = {
+  args: {
+    ...TaskChecked.args,
+  },
+  decorators,
+};
+
+export const TaskCheckedHover: Story = {
+  args: {
+    ...TaskChecked.args,
+  },
+  parameters: {
+    pseudo: { hover: true },
+  },
+};
+
+export const TaskCheckedNarrowHover: Story = {
+  args: {
+    ...TaskChecked.args,
+  },
+  decorators,
+  parameters: {
+    pseudo: { hover: true },
   },
 };

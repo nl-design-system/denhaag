@@ -34,9 +34,9 @@ The Card-as-link consists of:
 - `case-extended` - looks like `default`, but always shows a status in the Pre-header and a `DescriptionList` in the Body. The footer link is plain text (`linkText`), with no arrow icon.
 - `plan` - looks like a clipboard: colored background, border around the card and a "clipboard clip" decoration.
 - `product` - looks like `default`, no decoration, but with a thick top border and its own border-radius.
-- `list` - compact version for long lists of cards: no background, no decoration, stacked layout. Cards with this variant are meant to be placed below each other (for example in a `<ul>`), not next to each other.
+- `task` - compact version for long listviews of cards: no background, no decoration, stacked layout. Cards with this variant are meant to be placed below each other (for example in a `<ul>`), not next to each other.
 
-The cards do not switch to another variant on small screens. Which variant is used, and when (for example `list` once a page shows more than a certain number of cards), is up to the project that uses the component.
+The cards do not switch to another variant on small screens. Which variant is used, and when (for example `task` once a page shows more than a certain number of cards), is up to the project that uses the component.
 
 ## (Interactive) states
 
@@ -104,9 +104,35 @@ Users should be able to anticipate what will happen when they click a card.
 
 ### Do's
 
-Card-as-link must:
+### Veel zaken tonen: Case omzetten naar Task
 
-- ...
+Bij een lange lijst zaken is een rij Task-kaarten overzichtelijker dan een raster van Case-kaarten.
+De component schakelt hier niet zelf tussen. Het portaal kan dit bepalen met de prop `appearance`.
+
+```tsx
+const MAX_CASE_CARDS = 6;
+
+const appearance = cases.length > MAX_CASE_CARDS ? 'task' : 'case';
+
+<ul>
+  {cases.map((c) => (
+    <li key={c.id}>
+      <CardAsLink
+        appearance={appearance}
+        title={c.title}
+        headingLevel={3}
+        metadata={c.date}
+        href={c.href}
+      />
+    </li>
+  ))}
+</ul>
+```
+
+- `case` en `task` gebruiken dezelfde props (`title`, `metadata`, `href`), dus omschakelen vraagt geen andere data.
+- `preHeader` (bijvoorbeeld een `CheckedIcon`) wordt alleen door `task` getoond. Bij `case` zit de decoration al in de Pre-header.
+- Task-kaarten horen onder elkaar in een lijst, niet naast elkaar.
+- De drempel (hier 6) is een keuze van het portaal en geen onderdeel van de component.
 
 ### Don'ts
 
