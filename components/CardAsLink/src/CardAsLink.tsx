@@ -1,4 +1,4 @@
-import React, { AnchorHTMLAttributes, ComponentType, ReactNode } from 'react';
+import React, { AnchorHTMLAttributes, ComponentType, HTMLAttributes, ReactNode } from 'react';
 import clsx from 'clsx';
 import { ArrowRightIcon } from '@gemeente-denhaag/icons';
 import { BasicLink } from '@gemeente-denhaag/link';
@@ -20,7 +20,12 @@ export type CardAsLinkAppearance = 'default' | 'case' | 'plan' | 'product' | 'ta
 /** Allow real heading levels, never h1 (that belongs to the page itself) */
 export type CardAsLinkHeadingLevel = 2 | 3 | 4 | 5 | 6;
 
-export interface CardAsLinkProps {
+// Extends HTMLAttributes<HTMLDivElement>, like the Action does with its
+// element: all other props (className, id, data-*, aria-*) end up on the card.
+// The modifier classes `denhaag-card-as-link--hover`, `--focus` and `--active`
+// (via `className`) show the matching state without a real mouse or keyboard
+// action (used by the stories).
+export interface CardAsLinkProps extends HTMLAttributes<HTMLDivElement> {
   /** Small line of text above the heading/label, e.g. a status ("Pre-heading" in NLDS terms — not to be confused with the Pre-header slot) */
   preHeading?: ReactNode;
   /**
@@ -103,6 +108,7 @@ export const CardAsLink = ({
   descriptionList,
   linkText,
   Link = BasicLink,
+  ...props
 }: CardAsLinkProps) => {
   const hasDecoration = APPEARANCES_WITH_DECORATION.includes(appearance);
   const hasPreHeader = !hasDecoration && Boolean(preHeader);
@@ -143,7 +149,7 @@ export const CardAsLink = ({
     ));
 
   return (
-    <Base appearance={appearance} archived={archived}>
+    <Base appearance={appearance} archived={archived} {...props}>
       <Header>
         {/*
           <hgroup> needs a real heading (h1–h6) inside it. Without

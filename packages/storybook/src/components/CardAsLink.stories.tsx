@@ -28,6 +28,10 @@ const meta: Meta<typeof CardAsLink> = {
       control: 'select',
       options: [undefined, 2, 3, 4, 5, 6],
     },
+    labelVisualLevel: {
+      control: 'select',
+      options: [undefined, 2, 3, 4, 5, 6],
+    },
     metadata: {
       type: 'string',
     },
@@ -91,16 +95,6 @@ export const DefaultWithImage: Story = {
   decorators,
 };
 
-export const WithPreHeading: Story = {
-  args: {
-    ...Default.args,
-    preHeading: 'Dishes category',
-    headingLevel: 2,
-    subTitle: 'This impressive paella is a perfect party dish and a fun meal to cook.',
-  },
-  decorators,
-};
-
 // Explicit alias so the "case" color theme has its own clearly-named entry
 // in the sidebar. All Case/CaseArchived stories get a real Heading (not a
 // Label), since a Case represents its own subject/informatieblok per the
@@ -116,40 +110,33 @@ export const Case: Story = {
   decorators,
 };
 
-// --hover / --active / --focus-visible are not real DOM classes rendered by
-// the component itself — they only exist as CSS modifier classes in the
-// stylesheet as a fallback for consumers who can't rely on native
-// :hover/:active/:focus-visible (e.g. some test setups). In the browser and
-// in these stories, the native pseudo-classes are what actually apply, via
-// the addon-pseudo-states `pseudo` parameter below.
+// The state stories use the modifier classes --hover / --active / --focus
+// (e.g. denhaag-card-as-link--hover), which show the same styling as the native
+// :hover / :active / :focus-within states (see _base.scss). This way the state
+// stays visible without a real mouse or keyboard action, and without the
+// addon-pseudo-states toolbar.
 export const CaseHover: Story = {
   args: {
     ...Case.args,
+    className: 'denhaag-card-as-link--hover',
   },
   decorators,
-  parameters: {
-    pseudo: { hover: true },
-  },
 };
 
 export const CaseActive: Story = {
   args: {
     ...Case.args,
+    className: 'denhaag-card-as-link--active',
   },
   decorators,
-  parameters: {
-    pseudo: { active: true },
-  },
 };
 
 export const CaseFocusVisible: Story = {
   args: {
     ...Case.args,
+    className: 'denhaag-card-as-link--focus',
   },
   decorators,
-  parameters: {
-    pseudo: { focusVisible: true },
-  },
 };
 
 // The following Case sub-examples all use h3, one level below the base
@@ -203,31 +190,25 @@ export const CaseArchived: Story = {
 export const CaseArchivedHover: Story = {
   args: {
     ...CaseArchived.args,
+    className: 'denhaag-card-as-link--hover',
   },
   decorators,
-  parameters: {
-    pseudo: { hover: true },
-  },
 };
 
 export const CaseArchivedActive: Story = {
   args: {
     ...CaseArchived.args,
+    className: 'denhaag-card-as-link--active',
   },
   decorators,
-  parameters: {
-    pseudo: { active: true },
-  },
 };
 
 export const CaseArchivedFocusVisible: Story = {
   args: {
     ...CaseArchived.args,
+    className: 'denhaag-card-as-link--focus',
   },
   decorators,
-  parameters: {
-    pseudo: { focusVisible: true },
-  },
 };
 
 // Plan uses the same base structure as Case, but with a different
@@ -249,31 +230,25 @@ export const Plan: Story = {
 export const PlanHover: Story = {
   args: {
     ...Plan.args,
+    className: 'denhaag-card-as-link--hover',
   },
   decorators,
-  parameters: {
-    pseudo: { hover: true },
-  },
 };
 
 export const PlanActive: Story = {
   args: {
     ...Plan.args,
+    className: 'denhaag-card-as-link--active',
   },
   decorators,
-  parameters: {
-    pseudo: { active: true },
-  },
 };
 
 export const PlanFocusVisible: Story = {
   args: {
     ...Plan.args,
+    className: 'denhaag-card-as-link--focus',
   },
   decorators,
-  parameters: {
-    pseudo: { focusVisible: true },
-  },
 };
 
 // Archived is a grey state of the Plan appearance, not its own color theme —
@@ -283,6 +258,30 @@ export const PlanArchived: Story = {
     ...Plan.args,
     headingLevel: 3,
     archived: true,
+  },
+  decorators,
+};
+
+export const PlanArchivedHover: Story = {
+  args: {
+    ...PlanArchived.args,
+    className: 'denhaag-card-as-link--hover',
+  },
+  decorators,
+};
+
+export const PlanArchivedActive: Story = {
+  args: {
+    ...PlanArchived.args,
+    className: 'denhaag-card-as-link--active',
+  },
+  decorators,
+};
+
+export const PlanArchivedFocusVisible: Story = {
+  args: {
+    ...PlanArchived.args,
+    className: 'denhaag-card-as-link--focus',
   },
   decorators,
 };
@@ -307,31 +306,25 @@ export const Product: Story = {
 export const ProductHover: Story = {
   args: {
     ...Product.args,
+    className: 'denhaag-card-as-link--hover',
   },
   decorators,
-  parameters: {
-    pseudo: { hover: true },
-  },
 };
 
 export const ProductActive: Story = {
   args: {
     ...Product.args,
+    className: 'denhaag-card-as-link--active',
   },
   decorators,
-  parameters: {
-    pseudo: { active: true },
-  },
 };
 
 export const ProductFocusVisible: Story = {
   args: {
     ...Product.args,
+    className: 'denhaag-card-as-link--focus',
   },
   decorators,
-  parameters: {
-    pseudo: { focusVisible: true },
-  },
 };
 
 // Not an appearance of its own: this is the default card with the
@@ -409,18 +402,6 @@ export const TaskCheckedNarrow: Story = {
 export const TaskCheckedHover: Story = {
   args: {
     ...TaskChecked.args,
-  },
-  parameters: {
-    pseudo: { hover: true },
-  },
-};
-
-export const TaskCheckedNarrowHover: Story = {
-  args: {
-    ...TaskChecked.args,
-  },
-  decorators,
-  parameters: {
-    pseudo: { hover: true },
+    className: 'denhaag-card-as-link--hover',
   },
 };

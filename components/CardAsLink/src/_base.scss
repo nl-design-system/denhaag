@@ -2,6 +2,13 @@
 // one row (wide).
 $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
 
+// The focus outline around the whole card, from the focus tokens.
+@mixin card-focus-outline {
+  outline-color: var(--denhaag-card-as-link-focus-border-color);
+  outline-width: var(--denhaag-card-as-link-focus-border-width);
+  outline-style: var(--denhaag-card-as-link-focus-border-style);
+}
+
 @mixin case-default {
   --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-background-color);
   --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-case-border-color);
@@ -112,6 +119,8 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   --denhaag-card-as-link-border-radius: var(--denhaag-card-as-link-task-border-radius);
   --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-task-border-width);
   --denhaag-card-as-link-max-inline-size: var(--denhaag-card-as-link-task-max-inline-size);
+  --denhaag-card-as-link-heading-font-size: var(--denhaag-card-as-link-task-heading-font-size);
+  --denhaag-card-as-link-heading-line-height: var(--denhaag-card-as-link-task-heading-line-height);
   --denhaag-card-as-link-pre-header-padding-block-start: var(
     --denhaag-card-as-link-task-pre-header-padding-block-start
   );
@@ -123,6 +132,10 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   --denhaag-card-as-link-footer-column-gap: var(--denhaag-card-as-link-task-footer-column-gap);
 }
 
+// The modifier classes --hover, --focus and --active (e.g.
+// denhaag-card-as-link--hover) show the same styling as the native :hover,
+// :focus-within and :active states. They are meant for stories and tests, where
+// a state has to be shown without a real mouse or keyboard action.
 .denhaag-card-as-link {
   display: flex;
   flex-direction: column;
@@ -139,7 +152,8 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   overflow: hidden;
   perspective: 1800px;
 
-  &:hover {
+  &:hover,
+  &.denhaag-card-as-link--hover {
     cursor: pointer;
 
     --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-hover-background-color);
@@ -147,8 +161,9 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   }
 
   &:has(:focus-visible),
-  &:focus-within {
-    outline: var(--denhaag-focus-border);
+  &:focus-within,
+  &.denhaag-card-as-link--focus {
+    @include card-focus-outline;
 
     --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-focus-background-color);
     --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-focus-border-color);
@@ -157,7 +172,8 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
 
   // Active must come after focus so it remains visible while clicking.
   // Both states can apply at once, and the last matching rule wins.
-  &:active {
+  &:active,
+  &.denhaag-card-as-link--active {
     --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-active-background-color);
     --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-active-border-color);
   }
@@ -180,40 +196,44 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
       z-index: 1;
     }
 
-    &:hover {
+    &:hover,
+    &.denhaag-card-as-link--hover {
       @include case-hover;
     }
 
     &:has(:focus-visible),
-    &:focus-within {
-      outline: var(--denhaag-focus-border);
-
+    &:focus-within,
+    &.denhaag-card-as-link--focus {
+      @include card-focus-outline;
       @include case-focus;
     }
 
     // Same as above. Active must come after focus so it remains visible while clicking.
     // Both states can apply at once, and the last matching rule wins.
-    &:active {
+    &:active,
+    &.denhaag-card-as-link--active {
       @include case-active;
     }
 
     &.denhaag-card-as-link--archived {
       @include case-archived-default;
 
-      &:hover {
+      &:hover,
+      &.denhaag-card-as-link--hover {
         @include case-archived-hover;
       }
 
       &:has(:focus-visible),
-      &:focus-within {
-        outline: var(--denhaag-focus-border);
-
+      &:focus-within,
+      &.denhaag-card-as-link--focus {
+        @include card-focus-outline;
         @include case-focus;
       }
 
       // Same as above again. Active must come after focus so it remains visible while clicking.
       // Both states can apply at once, and the last matching rule wins.
-      &:active {
+      &:active,
+      &.denhaag-card-as-link--active {
         @include case-archived-active;
       }
     }
@@ -224,40 +244,44 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
 
     @include plan-default;
 
-    &:hover {
+    &:hover,
+    &.denhaag-card-as-link--hover {
       @include plan-hover;
     }
 
     &:has(:focus-visible),
-    &:focus-within {
-      outline: var(--denhaag-focus-border);
-
+    &:focus-within,
+    &.denhaag-card-as-link--focus {
+      @include card-focus-outline;
       @include plan-focus;
     }
 
     // Same as above. Active must come after focus so it remains visible while clicking.
     // Both states can apply at once, and the last matching rule wins.
-    &:active {
+    &:active,
+    &.denhaag-card-as-link--active {
       @include plan-active;
     }
 
     &.denhaag-card-as-link--archived {
       @include plan-archived-default;
 
-      &:hover {
+      &:hover,
+      &.denhaag-card-as-link--hover {
         @include plan-archived-hover;
       }
 
       &:has(:focus-visible),
-      &:focus-within {
-        outline: var(--denhaag-focus-border);
-
+      &:focus-within,
+      &.denhaag-card-as-link--focus {
+        @include card-focus-outline;
         @include plan-focus;
       }
 
       // Same as above again. Active must come after focus so it remains visible while clicking.
       // Both states can apply at once, and the last matching rule wins.
-      &:active {
+      &:active,
+      &.denhaag-card-as-link--active {
         @include plan-archived-active;
       }
     }
@@ -306,7 +330,6 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
     .denhaag-card-as-link__body {
       grid-column: 2 / 4;
       grid-row: 2;
-      margin-block-start: calc(-1 * var(--denhaag-card-as-link-header-padding-block-end));
     }
 
     // In the narrow layout the metadata lines up with the title, so the

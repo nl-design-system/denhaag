@@ -19,7 +19,7 @@
       "focus": {
         "background-color": { "value": "{basis.focus.background-color}" },
         "border-color": {
-          "value": "{basis.color.highlight-inverse.bg-default}"
+          "value": "{basis.focus.outline-color}"
         },
         "border-width": {
           "value": "{common.border-width.xl}"
@@ -147,7 +147,7 @@
         },
         "focus": {
           "decoration": {
-            "background-color": { "value": "{basis.color.highlight-inverse.bg-default}" }
+            "background-color": { "value": "{basis.focus.outline-color}" }
           }
         },
         "decoration": {
@@ -205,7 +205,7 @@
         "focus": {
           "decoration": {
             "clip": {
-              "color": { "value": "{basis.color.highlight-inverse.bg-default}" }
+              "color": { "value": "{basis.focus.outline-color}" }
             }
           }
         },
@@ -262,8 +262,12 @@
         "border-radius": { "value": "{basis.border-radius.none}" },
         "border-width": { "value": "{basis.border-width.md}" },
         "max-inline-size": { "value": "none" },
+        "heading": {
+          "font-size": { "value": "{basis.text.font-size.md}" },
+          "line-height": { "value": "{basis.text.line-height.md}" }
+        },
         "body": {
-          "padding-block-start": { "value": "{basis.space.block.md}" }
+          "padding-block-start": { "value": "{basis.space.none}" }
         },
         "footer": {
           "column-gap": { "value": "{basis.space.column.2xl}" },
