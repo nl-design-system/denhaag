@@ -24,7 +24,7 @@
   border-radius: var(--denhaag-card-as-link-decoration-paper-border-radius);
 }
 
-// The skewed element, needs change color same as the base.
+// The skewed element, needs to change color same as the base.
 // The @mixin "case-default" sets --denhaag-card-as-link-background-color to var(--denhaag-card-as-link-case-background-color)
 .denhaag-card-as-link__decoration::after {
   content: "";

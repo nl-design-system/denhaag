@@ -22,3 +22,19 @@
     display: block !important;
   }
 }
+
+// Pressing the card presses this link, this way the arrow keeps its own color.
+// The default state is included, so the color of the link component never wins
+// (blue for most cards, black for archived).
+// Link and visited are both included: the link component has its own color for
+// each of them, with the same specificity as this rule.
+.denhaag-card-as-link .denhaag-card-as-link__action {
+  &,
+  &:link,
+  &:visited,
+  &:hover,
+  &:focus,
+  &:active {
+    color: var(--denhaag-card-as-link-link-icon-color);
+  }
+}

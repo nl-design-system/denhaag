@@ -3,7 +3,7 @@
   flex-shrink: 0;
   align-items: center;
   justify-content: space-between;
-  gap: var(--denhaag-card-as-link-footer-gap, 0);
+  column-gap: var(--denhaag-card-as-link-footer-column-gap, 0);
   padding-block-start: var(--denhaag-card-as-link-footer-padding-block-start);
   padding-block-end: var(--denhaag-card-as-link-footer-padding-block-end);
   padding-inline-start: var(--denhaag-card-as-link-footer-padding-inline-start);

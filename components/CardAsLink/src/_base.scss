@@ -77,6 +77,14 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-plan-active-border-color);
 }
 
+// Plan has a clip instead of a decoration, so on focus the clip gets
+// its own color on top of the shared focus colors.
+@mixin plan-focus {
+  @include case-focus;
+
+  --denhaag-card-as-link-decoration-clip-color: var(--denhaag-card-as-link-plan-focus-decoration-clip-color);
+}
+
 @mixin plan-archived-default {
   --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-plan-archived-background-color);
   --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-plan-archived-border-color);
@@ -112,7 +120,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
     --denhaag-card-as-link-task-pre-header-padding-inline-start
   );
   --denhaag-card-as-link-body-padding-block-start: var(--denhaag-card-as-link-task-body-padding-block-start);
-  --denhaag-card-as-link-footer-gap: var(--denhaag-card-as-link-task-footer-column-gap);
+  --denhaag-card-as-link-footer-column-gap: var(--denhaag-card-as-link-task-footer-column-gap);
 }
 
 .denhaag-card-as-link {
@@ -224,7 +232,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
     &:focus-within {
       outline: var(--denhaag-focus-border);
 
-      @include case-focus;
+      @include plan-focus;
     }
 
     // Same as above. Active must come after focus so it remains visible while clicking.
@@ -244,7 +252,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
       &:focus-within {
         outline: var(--denhaag-focus-border);
 
-        @include case-focus;
+        @include plan-focus;
       }
 
       // Same as above again. Active must come after focus so it remains visible while clicking.
