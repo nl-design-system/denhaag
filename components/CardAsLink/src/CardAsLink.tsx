@@ -33,8 +33,8 @@ export interface CardAsLinkProps extends HTMLAttributes<HTMLDivElement> {
    * also serves as the accessible name (`aria-label`) for the icon-only footer link.
    */
   title: string;
-  /** `subTitle`: additional descriptive text shown in the Body, below the title. Optional. */
-  subTitle?: ReactNode;
+  /** `description`: additional descriptive text shown in the Body, below the title. */
+  description?: ReactNode;
   /**
    * `headingLevel`: controls how `title` is rendered. Without it the title
    * is a plain label paragraph (<p>), not a heading, so the card does not
@@ -54,10 +54,15 @@ export interface CardAsLinkProps extends HTMLAttributes<HTMLDivElement> {
   metadata?: ReactNode;
   /**
    * `body`: renders any content in the Body. Takes priority over
-   * `descriptionList` and `subTitle` when set.
+   * `descriptionList` and `description` when set.
    */
   body?: ReactNode;
-  href?: string;
+  /**
+   * `href`: where the card links to. Required: the card is only clickable
+   * through the link in the footer, which is stretched over the whole card.
+   * Without a link the card would look clickable but do nothing.
+   */
+  href: string;
   /** Which form the card has. Matches the "Appearance" property in the NLDS Figma file */
   appearance?: CardAsLinkAppearance;
   /**
@@ -74,7 +79,7 @@ export interface CardAsLinkProps extends HTMLAttributes<HTMLDivElement> {
   preHeader?: ReactNode;
   /**
    * `descriptionList`: renders a DescriptionList in the Body instead of the
-   * subTitle description paragraph.
+   * description paragraph.
    */
   descriptionList?: DescriptionListProps['items'];
   /**
@@ -96,7 +101,7 @@ const APPEARANCES_WITH_DECORATION: CardAsLinkAppearance[] = ['case', 'plan'];
 export const CardAsLink = ({
   preHeading,
   title,
-  subTitle,
+  description,
   headingLevel,
   labelVisualLevel,
   metadata,
@@ -113,7 +118,6 @@ export const CardAsLink = ({
   const hasDecoration = APPEARANCES_WITH_DECORATION.includes(appearance);
   const hasPreHeader = !hasDecoration && Boolean(preHeader);
   const hasLinkText = Boolean(linkText);
-  const hasFooter = Boolean(metadata || href);
 
   const titleElement = headingLevel ? (
     <Heading level={headingLevel} className="denhaag-card-as-link__heading">
@@ -139,13 +143,13 @@ export const CardAsLink = ({
     </>
   );
 
-  // `body` takes priority over `descriptionList`, which takes priority over `subTitle`.
+  // `body` takes priority over `descriptionList`, which takes priority over `description`.
   const bodyContent =
     body ||
     (descriptionList ? (
       <DescriptionList items={descriptionList} />
     ) : (
-      subTitle && <Paragraph className="denhaag-card-as-link__description">{subTitle}</Paragraph>
+      description && <Paragraph className="denhaag-card-as-link__description">{description}</Paragraph>
     ));
 
   return (
@@ -173,11 +177,11 @@ export const CardAsLink = ({
         </PreHeader>
       )}
       {hasPreHeader && <PreHeader>{preHeader}</PreHeader>}
-      {/* `body` renders any content in the Body and takes priority over `descriptionList` and `subTitle`. */}
+      {/* `body` renders any content in the Body and takes priority over `descriptionList` and `description`. */}
       {bodyContent && <Body>{bodyContent}</Body>}
-      {hasFooter && (
-        <Footer>
-          {/*
+      {/* The footer is always shown: `href` is required, so there is always a link. */}
+      <Footer>
+        {/*
           The footer always has two fixed zones — __meta (left)
           and __link-icon (right) — instead of relying on
           justify-content: space-between with a variable number of
@@ -188,24 +192,23 @@ export const CardAsLink = ({
           icon, a plain text link, an icon from a different icon
           library, etc.).
         */}
-          <Meta>
-            {hasLinkText
-              ? href && (
-                  <Action href={href} Action={Link}>
-                    {linkText}
-                  </Action>
-                )
-              : metadata}
-          </Meta>
-          <div className="denhaag-card-as-link__link-icon">
-            {!hasLinkText && href && (
-              <Action aria-label={title} href={href} Action={Link}>
-                <ArrowRightIcon className="denhaag-card-as-link__arrow" />
-              </Action>
-            )}
-          </div>
-        </Footer>
-      )}
+        <Meta>
+          {hasLinkText ? (
+            <Action href={href} Action={Link}>
+              {linkText}
+            </Action>
+          ) : (
+            metadata
+          )}
+        </Meta>
+        <div className="denhaag-card-as-link__link-icon">
+          {!hasLinkText && (
+            <Action aria-label={title} href={href} Action={Link}>
+              <ArrowRightIcon className="denhaag-card-as-link__arrow" />
+            </Action>
+          )}
+        </div>
+      </Footer>
     </Base>
   );
 };

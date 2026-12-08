@@ -24,8 +24,8 @@ The Card-as-link consists of four slots:
 
 1. Pre-header (optional) - a decoration (`case`, `plan`) or content you pass in with the `preHeader` prop, such as an `<img>`, an icon (`CheckedIcon` in `task`) or a status component such as `Alert`/`DataBadge`.
 2. Header - contains the optional pre-heading (`preHeading`) and the Heading/Label (`title`).
-3. Body (optional) - contains a description paragraph (`subTitle`), a `DescriptionList` (`descriptionList`) or other content (`body`).
-4. Footer (optional, shown when there is `metadata` and/or an `href`) - has two fixed zones: `__meta` and `__link-icon`, so the alignment stays correct when one of them is empty.
+3. Body (optional) - contains a description paragraph (`description`), a `DescriptionList` (`descriptionList`) or other content (`body`).
+4. Footer - always present, because `href` is required. It has two fixed zones: `__meta` and `__link-icon`, so the alignment stays correct when one of them is empty.
 
 ## Appearances
 
@@ -47,7 +47,7 @@ The Card-as-link contains the states default, hover, active and focus/focus-visi
 
 `archived` is a boolean prop, not an interaction state and not a separate appearance. Archived cards still need to be clickable (so users can see data from the past, like completed Plans or archived Cases). Only `case` and `plan` have archived styling (`case.archived.*`, `plan.archived.*`).
 
-The whole card is one large clickable area. The 'real link' is in the footer and is stretched over the card with CSS (see `_action.scss`). Screen readers read the text from the `aria-label`.
+The whole card is one large clickable area. The 'real link' is in the footer and is stretched over the card with CSS (see `_action.scss`). Because the card is only clickable through this link, `href` is required: a card without a link would look clickable but do nothing. Screen readers read the text from the `aria-label`.
 
 ### Showing states in Storybook
 
@@ -84,7 +84,7 @@ _Card_
 - _Body_ (optional)
   - description
   - description-list
-- _Footer_ (optional)
+- _Footer_
   - __meta (metadata, can also be a date)
   - __link-icon
 

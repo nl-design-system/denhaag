@@ -21,7 +21,7 @@ const meta: Meta<typeof CardAsLink> = {
     title: {
       type: 'string',
     },
-    subTitle: {
+    description: {
       type: 'string',
     },
     headingLevel: {
@@ -71,7 +71,7 @@ const decorators: typeof meta.decorators = [
 export const Default: Story = {
   args: {
     title: 'Shrimp and Chorizo Paella',
-    subTitle: 'This impressive paella is a perfect party dish and a fun meal to cook.',
+    description: 'This impressive paella is a perfect party dish and a fun meal to cook.',
     metadata: '',
     href: '#',
     appearance: 'default',
@@ -104,7 +104,7 @@ export const Case: Story = {
     ...Default.args,
     appearance: 'case',
     headingLevel: 2,
-    subTitle: 'This impressive paella is a perfect party dish and a fun meal to cook.',
+    description: 'This impressive paella is a perfect party dish and a fun meal to cook.',
     href: '#',
   },
   decorators,
@@ -294,7 +294,7 @@ export const PlanArchivedFocusVisible: Story = {
 export const Product: Story = {
   args: {
     title: 'Parkeervergunning bewoners',
-    subTitle: '34-FJT-23',
+    description: '34-FJT-23',
     appearance: 'product',
     headingLevel: 2,
     metadata: '1 april 2026',
@@ -379,7 +379,7 @@ export const TaskWithMetaData: Story = {
 export const TaskWithBody: Story = {
   args: {
     ...TaskWithDate.args,
-    subTitle: 'Upload je bewijs van inkomen.',
+    description: 'Upload je bewijs van inkomen.',
   },
 };
 

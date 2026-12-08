@@ -36,6 +36,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-focus-background-color);
   --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-focus-border-color);
   --denhaag-card-as-link-color: var(--denhaag-card-as-link-focus-color);
+  --denhaag-card-as-link-link-icon-color: var(--denhaag-card-as-link-focus-link-icon-color);
   --denhaag-card-as-link-decoration-background-color: var(
     --denhaag-card-as-link-case-focus-decoration-background-color
   );
@@ -121,6 +122,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   --denhaag-card-as-link-max-inline-size: var(--denhaag-card-as-link-task-max-inline-size);
   --denhaag-card-as-link-heading-font-size: var(--denhaag-card-as-link-task-heading-font-size);
   --denhaag-card-as-link-heading-line-height: var(--denhaag-card-as-link-task-heading-line-height);
+  --denhaag-card-as-link-checked-icon-color: var(--denhaag-card-as-link-task-checked-icon-color);
   --denhaag-card-as-link-pre-header-padding-block-start: var(
     --denhaag-card-as-link-task-pre-header-padding-block-start
   );
@@ -168,6 +170,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
     --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-focus-background-color);
     --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-focus-border-color);
     --denhaag-card-as-link-color: var(--denhaag-card-as-link-focus-color);
+    --denhaag-card-as-link-link-icon-color: var(--denhaag-card-as-link-focus-link-icon-color);
   }
 
   // Active must come after focus so it remains visible while clicking.
@@ -313,12 +316,19 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
     border-block-end: var(--denhaag-card-as-link-border-width, 0) solid
       var(--denhaag-card-as-link-border-color, transparent);
 
+    // The checked icon (Pre-header) changes color on focus, like the link icon.
+    &:has(:focus-visible),
+    &:focus-within,
+    &.denhaag-card-as-link--focus {
+      --denhaag-card-as-link-checked-icon-color: var(--denhaag-card-as-link-task-focus-checked-icon-color);
+    }
+
     .denhaag-card-as-link__pre-header {
       grid-column: 1;
       grid-row: 1;
       display: flex;
       align-items: center;
-      color: var(--denhaag-card-as-link-task-checked-icon-color);
+      color: var(--denhaag-card-as-link-checked-icon-color);
     }
 
     .denhaag-card-as-link__header {

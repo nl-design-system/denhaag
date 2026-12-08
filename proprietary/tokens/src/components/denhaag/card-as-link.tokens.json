@@ -27,7 +27,10 @@
         "border-style": {
           "value": "{basis.focus.border-style}"
         },
-        "color": { "value": "{basis.focus.color}" }
+        "color": { "value": "{basis.focus.color}" },
+        "link-icon": {
+          "color": { "value": "{basis.focus.color}" }
+        }
       },
       "heading": {
         "color": { "value": "{basis.heading.color}" },
@@ -61,7 +64,7 @@
         "font-size": { "value": "{basis.text.font-size.sm}" },
         "font-weight": { "value": "{basis.text.font-weight.bold}" },
         "letter-spacing": { "value": "{basis.text.letter-spacing.sm}" },
-        "line-height": { "value": "1.5" },
+        "line-height": { "value": "{basis.text.line-height.md}" },
         "text-transform": { "value": "uppercase" }
       },
       "meta": {
@@ -184,18 +187,18 @@
         }
       },
       "plan": {
-        "background-color": { "value": "{basis.color.default.bg-document}" },
+        "background-color": { "value": "{basis.color.default.bg-subtle}" },
         "border-color": { "value": "{basis.color.accent-3.bg-default}" },
         "border-width": { "value": "{common.border-width.2xl}" },
         "color": { "value": "{basis.color.default.color-active}" },
         "min-block-size": { "value": "12rem" },
         "active": {
           "background-color": { "value": "{basis.color.accent-3.bg-default}" },
-          "border-color": { "value": "{basis.color.accent-3.bg-active}" }
+          "border-color": { "value": "{basis.color.accent-3.bg-default}" }
         },
         "hover": {
           "background-color": { "value": "{basis.color.accent-3.bg-default}" },
-          "border-color": { "value": "{basis.color.accent-3.bg-hover}" }
+          "border-color": { "value": "{basis.color.accent-3.bg-default}" }
         },
         "decoration": {
           "clip": {
@@ -281,6 +284,13 @@
         "checked": {
           "icon": {
             "color": { "value": "{basis.color.info.color-subtle}" }
+          }
+        },
+        "focus": {
+          "checked": {
+            "icon": {
+              "color": { "value": "{basis.focus.color}" }
+            }
           }
         }
       }
