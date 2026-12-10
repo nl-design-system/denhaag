@@ -1,0 +1,18 @@
+{
+  "of": {
+    "formio-content": {
+      "info": {
+        "padding-inline-start": { "value": "{basis.space.none}" }
+      },
+      "success": {
+        "padding-inline-start": { "value": "{basis.space.none}" }
+      },
+      "warning": {
+        "padding-inline-start": { "value": "{basis.space.none}" }
+      },
+      "error": {
+        "padding-inline-start": { "value": "{basis.space.none}" }
+      }
+    }
+  }
+}
