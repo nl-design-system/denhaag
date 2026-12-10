@@ -1,0 +1,382 @@
+// Width of the Task card at which it switches from stacked (narrow) to
+// one row (wide).
+$denhaag-card-as-link-task-container-breakpoint: 30rem !default;
+
+// The focus outline around the whole card, from the focus tokens.
+@mixin card-focus-outline {
+  outline-color: var(--denhaag-card-as-link-focus-border-color);
+  outline-width: var(--denhaag-card-as-link-focus-border-width);
+  outline-style: var(--denhaag-card-as-link-focus-border-style);
+}
+
+@mixin case-default {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-case-border-color);
+  --denhaag-card-as-link-color: var(--denhaag-card-as-link-case-color);
+  --denhaag-card-as-link-min-block-size: var(--denhaag-card-as-link-case-min-block-size);
+  --denhaag-card-as-link-decoration-background-color: var(--denhaag-card-as-link-case-decoration-background-color);
+  --denhaag-card-as-link-decoration-paper-background-color: var(
+    --denhaag-card-as-link-case-decoration-paper-background-color
+  );
+  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-case-heading-color);
+}
+
+@mixin case-hover {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-hover-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-case-hover-border-color);
+}
+
+@mixin case-active {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-active-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-case-active-border-color);
+  --denhaag-card-as-link-decoration-background-color: var(--denhaag-card-as-link-case-active-background-color);
+}
+
+@mixin case-focus {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-focus-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-focus-border-color);
+  --denhaag-card-as-link-color: var(--denhaag-card-as-link-focus-color);
+  --denhaag-card-as-link-link-icon-color: var(--denhaag-card-as-link-focus-link-icon-color);
+  --denhaag-card-as-link-decoration-background-color: var(
+    --denhaag-card-as-link-case-focus-decoration-background-color
+  );
+}
+
+@mixin case-archived-default {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-archived-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-case-archived-border-color);
+  --denhaag-card-as-link-color: var(--denhaag-card-as-link-case-archived-color);
+  --denhaag-card-as-link-decoration-background-color: var(
+    --denhaag-card-as-link-case-archived-decoration-background-color
+  );
+  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-case-archived-heading-color);
+  --denhaag-card-as-link-link-icon-color: var(--denhaag-card-as-link-case-archived-link-icon-color);
+}
+
+@mixin case-archived-hover {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-archived-hover-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-case-archived-hover-border-color);
+}
+
+@mixin case-archived-active {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-archived-active-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-case-archived-active-border-color);
+  --denhaag-card-as-link-decoration-background-color: var(--denhaag-card-as-link-case-archived-active-background-color);
+}
+
+@mixin plan-default {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-plan-background-color);
+  --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-plan-border-width);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-plan-border-color);
+  --denhaag-card-as-link-color: var(--denhaag-card-as-link-plan-color);
+  --denhaag-card-as-link-min-block-size: var(--denhaag-card-as-link-plan-min-block-size);
+  --denhaag-card-as-link-decoration-clip-color: var(--denhaag-card-as-link-plan-decoration-clip-color);
+  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-plan-heading-color);
+  --denhaag-card-as-link-link-icon-color: var(--denhaag-card-as-link-plan-link-icon-color);
+}
+
+@mixin plan-hover {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-plan-hover-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-plan-hover-border-color);
+}
+
+@mixin plan-active {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-plan-active-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-plan-active-border-color);
+}
+
+// Plan has a clip instead of a decoration, so on focus the clip gets
+// its own color on top of the shared focus colors.
+@mixin plan-focus {
+  @include case-focus;
+
+  --denhaag-card-as-link-decoration-clip-color: var(--denhaag-card-as-link-plan-focus-decoration-clip-color);
+}
+
+@mixin plan-archived-default {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-plan-archived-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-plan-archived-border-color);
+  --denhaag-card-as-link-color: var(--denhaag-card-as-link-plan-archived-color);
+  --denhaag-card-as-link-decoration-clip-color: var(--denhaag-card-as-link-plan-archived-decoration-clip-color);
+  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-plan-archived-heading-color);
+  --denhaag-card-as-link-link-icon-color: var(--denhaag-card-as-link-plan-archived-link-icon-color);
+}
+
+@mixin plan-archived-hover {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-plan-archived-hover-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-plan-archived-hover-border-color);
+}
+
+@mixin plan-archived-active {
+  --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-plan-archived-active-background-color);
+  --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-plan-archived-active-border-color);
+}
+
+@mixin product-default {
+  --denhaag-card-as-link-border-radius: var(--denhaag-card-as-link-product-border-radius);
+}
+
+@mixin task-default {
+  --denhaag-card-as-link-border-radius: var(--denhaag-card-as-link-task-border-radius);
+  --denhaag-card-as-link-border-width: var(--denhaag-card-as-link-task-border-width);
+  --denhaag-card-as-link-max-inline-size: var(--denhaag-card-as-link-task-max-inline-size);
+  --denhaag-card-as-link-heading-font-size: var(--denhaag-card-as-link-task-heading-font-size);
+  --denhaag-card-as-link-heading-line-height: var(--denhaag-card-as-link-task-heading-line-height);
+  --denhaag-card-as-link-checked-icon-color: var(--denhaag-card-as-link-task-checked-icon-color);
+  --denhaag-card-as-link-pre-header-padding-block-start: var(
+    --denhaag-card-as-link-task-pre-header-padding-block-start
+  );
+  --denhaag-card-as-link-pre-header-padding-block-end: var(--denhaag-card-as-link-task-pre-header-padding-block-end);
+  --denhaag-card-as-link-pre-header-padding-inline-start: var(
+    --denhaag-card-as-link-task-pre-header-padding-inline-start
+  );
+  --denhaag-card-as-link-body-padding-block-start: var(--denhaag-card-as-link-task-body-padding-block-start);
+  --denhaag-card-as-link-footer-column-gap: var(--denhaag-card-as-link-task-footer-column-gap);
+}
+
+// The modifier classes --hover, --focus and --active (e.g.
+// denhaag-card-as-link--hover) show the same styling as the native :hover,
+// :focus-within and :active states. They are meant for stories and tests, where
+// a state has to be shown without a real mouse or keyboard action.
+.denhaag-card-as-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  max-inline-size: var(--denhaag-card-as-link-max-inline-size);
+  min-block-size: var(--denhaag-card-as-link-min-block-size);
+  background: var(--denhaag-card-as-link-background-color);
+  color: var(--denhaag-card-as-link-color);
+  border-radius: var(--denhaag-card-as-link-border-radius);
+  border: var(--denhaag-card-as-link-border-width, 0) solid var(--denhaag-card-as-link-border-color, transparent);
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  perspective: 1800px;
+
+  &:hover,
+  &.denhaag-card-as-link--hover {
+    cursor: pointer;
+
+    --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-hover-background-color);
+    --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-hover-border-color);
+  }
+
+  &:has(:focus-visible),
+  &:focus-within,
+  &.denhaag-card-as-link--focus {
+    @include card-focus-outline;
+
+    --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-focus-background-color);
+    --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-focus-border-color);
+    --denhaag-card-as-link-color: var(--denhaag-card-as-link-focus-color);
+    --denhaag-card-as-link-link-icon-color: var(--denhaag-card-as-link-focus-link-icon-color);
+  }
+
+  // Active must come after focus so it remains visible while clicking.
+  // Both states can apply at once, and the last matching rule wins.
+  &:active,
+  &.denhaag-card-as-link--active {
+    --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-active-background-color);
+    --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-active-border-color);
+  }
+
+  &--case {
+    @include case-default;
+
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: var(--denhaag-card-as-link-before-display, block);
+
+      // width: 200px; = too narrow for wider screens
+      width: 65%;
+      height: 24px;
+      content: "";
+      border-radius: 0 var(--denhaag-card-as-link-border-radius) 0 0;
+      background: var(--denhaag-card-as-link-background-color);
+      z-index: 1;
+    }
+
+    &:hover,
+    &.denhaag-card-as-link--hover {
+      @include case-hover;
+    }
+
+    &:has(:focus-visible),
+    &:focus-within,
+    &.denhaag-card-as-link--focus {
+      @include card-focus-outline;
+      @include case-focus;
+    }
+
+    // Same as above. Active must come after focus so it remains visible while clicking.
+    // Both states can apply at once, and the last matching rule wins.
+    &:active,
+    &.denhaag-card-as-link--active {
+      @include case-active;
+    }
+
+    &.denhaag-card-as-link--archived {
+      @include case-archived-default;
+
+      &:hover,
+      &.denhaag-card-as-link--hover {
+        @include case-archived-hover;
+      }
+
+      &:has(:focus-visible),
+      &:focus-within,
+      &.denhaag-card-as-link--focus {
+        @include card-focus-outline;
+        @include case-focus;
+      }
+
+      // Same as above again. Active must come after focus so it remains visible while clicking.
+      // Both states can apply at once, and the last matching rule wins.
+      &:active,
+      &.denhaag-card-as-link--active {
+        @include case-archived-active;
+      }
+    }
+  }
+
+  &--plan {
+    overflow: visible;
+
+    @include plan-default;
+
+    &:hover,
+    &.denhaag-card-as-link--hover {
+      @include plan-hover;
+    }
+
+    &:has(:focus-visible),
+    &:focus-within,
+    &.denhaag-card-as-link--focus {
+      @include card-focus-outline;
+      @include plan-focus;
+    }
+
+    // Same as above. Active must come after focus so it remains visible while clicking.
+    // Both states can apply at once, and the last matching rule wins.
+    &:active,
+    &.denhaag-card-as-link--active {
+      @include plan-active;
+    }
+
+    &.denhaag-card-as-link--archived {
+      @include plan-archived-default;
+
+      &:hover,
+      &.denhaag-card-as-link--hover {
+        @include plan-archived-hover;
+      }
+
+      &:has(:focus-visible),
+      &:focus-within,
+      &.denhaag-card-as-link--focus {
+        @include card-focus-outline;
+        @include plan-focus;
+      }
+
+      // Same as above again. Active must come after focus so it remains visible while clicking.
+      // Both states can apply at once, and the last matching rule wins.
+      &:active,
+      &.denhaag-card-as-link--active {
+        @include plan-archived-active;
+      }
+    }
+  }
+
+  &--product {
+    @include product-default;
+
+    border-block-start: var(--denhaag-card-as-link-product-border-block-start-width) solid
+      var(--denhaag-card-as-link-product-border-block-start-color);
+  }
+
+  // The task appearance only sets its default look. Hover, focus and active
+  // come from the base rules above, which have a higher specificity.
+  // Only a bottom border, so it can be stacked as a list of tasks.
+  // The card itself is the container (container-type) and a grid. A card
+  // can't style itself with its own container query, so the layout is
+  // switched by moving the slots (see the @container rule below this block).
+  // Narrow (default): Pre-header and Header on the first row, Body and Footer
+  // below.
+  &--task {
+    @include task-default;
+
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-content: center;
+    container-type: inline-size;
+    border: 0;
+    border-block-end: var(--denhaag-card-as-link-border-width, 0) solid
+      var(--denhaag-card-as-link-border-color, transparent);
+
+    // The checked icon (Pre-header) changes color on focus, like the link icon.
+    &:has(:focus-visible),
+    &:focus-within,
+    &.denhaag-card-as-link--focus {
+      --denhaag-card-as-link-checked-icon-color: var(--denhaag-card-as-link-task-focus-checked-icon-color);
+    }
+
+    .denhaag-card-as-link__pre-header {
+      grid-column: 1;
+      grid-row: 1;
+      display: flex;
+      align-items: center;
+      color: var(--denhaag-card-as-link-checked-icon-color);
+    }
+
+    .denhaag-card-as-link__header {
+      grid-column: 2 / 4;
+      grid-row: 1;
+    }
+
+    // The Body sits directly under the title.
+    .denhaag-card-as-link__body {
+      grid-column: 2 / 4;
+      grid-row: 2;
+    }
+
+    // In the narrow layout the metadata lines up with the title, so the
+    // Footer gets the same left padding as the Header.
+    .denhaag-card-as-link__footer {
+      grid-column: 2 / 4;
+      grid-row: 3;
+      justify-content: space-between;
+
+      --denhaag-card-as-link-footer-padding-block-start: 0;
+      --denhaag-card-as-link-footer-padding-inline-start: var(--denhaag-card-as-link-header-padding-inline-start);
+    }
+  }
+}
+
+// Wide Task: one row. Pre-header, then Header with Body below it, and on the
+// right the Footer with the metadata directly next to the arrow.
+@container (min-width: #{$denhaag-card-as-link-task-container-breakpoint}) {
+  .denhaag-card-as-link--task {
+    .denhaag-card-as-link__header {
+      grid-column: 2;
+      grid-row: 1;
+    }
+
+    .denhaag-card-as-link__body {
+      grid-column: 2;
+      grid-row: 2;
+    }
+
+    .denhaag-card-as-link__footer {
+      grid-column: 3;
+      grid-row: 1 / span 2;
+      align-self: center;
+      justify-content: flex-end;
+
+      --denhaag-card-as-link-footer-padding-block-start: var(--denhaag-card-as-link-footer-padding-block-end);
+      --denhaag-card-as-link-footer-padding-inline-start: var(--denhaag-card-as-link-task-footer-padding-inline-start);
+    }
+  }
+}
