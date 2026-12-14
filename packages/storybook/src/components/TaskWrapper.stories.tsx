@@ -9,6 +9,10 @@ import React from 'react';
 type Story = StoryObj<typeof meta>;
 
 const meta: Meta<typeof TaskWrapper> = {
+  // Mijn Services chapter
+  title: 'Mijn Services/TaskWrapper',
+  // id for Tokens-tab (withDesignTokens.ts: 'task-wrapper')
+  id: 'react-taskwrapper',
   component: TaskWrapper,
   tags: ['autodocs'],
   argTypes: {

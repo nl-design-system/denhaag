@@ -1,11 +1,15 @@
 <!-- @license CC0-1.0 -->
 
-# Task Wrapper
+# Mijn Services Task Wrapper
 
-[//]: # (ToDo: get correct links when component is published)
-[//]: # ([![npm version]&#40;https://img.shields.io/npm/v/@gemeente-denhaag/...&#41;]&#40;https://www.npmjs.com/package/@gemeente-denhaag/...&#41;)
+[//]: # (ToDo: add Npm link when component is published)
 
 Task Wrapper is used as a navigation link to multiple other (detail) pages. Or it can be just a wrapper with no links at all.
+
+## Mijn Services
+
+MijnServices is an initiative in which organisations collaborate on reusable, accessible components, patterns, designs and templates for the personal online environment (MijnOmgeving) of residents and entrepreneurs.
+It uses the NL Design System and was established by VNG.
 
 ## Structure
 
