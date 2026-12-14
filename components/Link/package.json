@@ -31,11 +31,11 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@gemeente-denhaag/icons": "workspace:*",
     "@nl-design-system-candidate/link-css": "3.0.0",
     "clsx": "2.1.1"
   },
   "dependencies": {
+    "@gemeente-denhaag/icons": "workspace:*",
     "@nl-design-system-candidate/link-react": "1.1.9"
   },
   "peerDependencies": {
