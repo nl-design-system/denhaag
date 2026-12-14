@@ -1,6 +1,6 @@
 const TableScroll = (
   scrollButtonsContainerClassName = '.denhaag-table__scroll-buttons',
-  scrollButtonsClassName = '.denhaag-table__scroll-buttons .denhaag-button',
+  scrollButtonsClassName = '.denhaag-table__scroll-buttons button',
   scrollButtonLeft = 'denhaag-table__scroll-buttons-left',
   scrollButtonRight = 'denhaag-table__scroll-buttons-right',
   scrollButtonsDisabled = 'denhaag-table__scroll-buttons--disabled',
