@@ -33,6 +33,15 @@ const spacings = spacingMatrix
   })
   .filter((i) => i.length > 0);
 
+// Components whose CSS does not read a `--<component>-margin-block-*` custom property.
+// For these the margin is set directly instead of through a custom property.
+const directMarginComponents = new Set(['nl-button']);
+
+const marginProperty = (component: string, side: 'start' | 'end') =>
+  directMarginComponents.has(component)
+    ? `margin-block-${side}`
+    : `--${component.replace('--', '-')}-margin-block-${side}`;
+
 fs.writeFileSync(
   path.resolve('src/_mixin.scss'),
   spacings
@@ -41,14 +50,14 @@ fs.writeFileSync(
       const mixins = space.map(
         ({ component, sibling, spacing }) => `
   .${component}:has(+ .${sibling}) {
-    --${component.replace('--', '-')}-margin-block-end: var(--denhaag-rich-text-${spacing}-margin-block-end);
+    ${marginProperty(component, 'end')}: var(--denhaag-rich-text-${spacing}-margin-block-end);
   }
 `,
       );
 
       return `@mixin ${componentName} {
   .${componentName}:first-child {
-    --${componentName.replace('--', '-')}-margin-block-start: 0;
+    ${marginProperty(componentName, 'start')}: 0;
   }
 ${mixins.join('')}
 }`;
