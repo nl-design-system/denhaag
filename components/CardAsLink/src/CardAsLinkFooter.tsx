@@ -1,14 +1,14 @@
 import React, { HTMLAttributes, PropsWithChildren } from 'react';
 import clsx from 'clsx';
 
-export type CardAsLinkFooterProps = HTMLAttributes<HTMLElement>;
+export type CardAsLinkFooterProps = HTMLAttributes<HTMLDivElement>;
 
 export const CardAsLinkFooter = ({ className, children, ...props }: PropsWithChildren<CardAsLinkFooterProps>) => {
   const classNames = clsx('denhaag-card-as-link__footer', className);
   return (
-    <footer className={classNames} {...props}>
+    <div className={classNames} {...props}>
       {children}
-    </footer>
+    </div>
   );
 };
 

@@ -62,7 +62,7 @@ export default meta;
 
 const decorators: typeof meta.decorators = [
   (Story) => (
-    <div style={{ maxWidth: '360px' }}>
+    <div style={{ maxInlineSize: '360px' }}>
       <Story />
     </div>
   ),

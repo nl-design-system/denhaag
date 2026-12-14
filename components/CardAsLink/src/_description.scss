@@ -1,7 +1,7 @@
 .denhaag-card-as-link__description {
   --nl-paragraph-font-size: var(--denhaag-card-as-link-description-font-size);
   --nl-paragraph-line-height: var(--denhaag-card-as-link-description-line-height);
-  --nl-paragraph-color: var(--denhaag-card-as-link-color);
+  --nl-paragraph-color: var(--denhaag-card-as-link-description-color, var(--denhaag-card-as-link-color));
   --nl-paragraph-paragraph-margin-block-start: var(--denhaag-card-as-link-description-margin-block-start);
 
   margin-block-start: 0;

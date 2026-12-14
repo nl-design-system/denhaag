@@ -139,7 +139,7 @@
         "background-color": { "value": "{basis.color.accent-3.bg-default}" },
         "border-color": { "value": "{basis.color.default.bg-document}" },
         "color": { "value": "{basis.color.default.color-active}" },
-        "min-block-size": { "value": "12rem" },
+        "min-block-size": { "value": "15rem" },
         "active": {
           "background-color": { "value": "{basis.color.accent-3.bg-active}" },
           "border-color": { "value": "{basis.color.default.bg-document}" }
@@ -160,8 +160,30 @@
             "border-radius": { "value": "{basis.border-radius.none}" }
           }
         },
+        "header": {
+          "padding-block-start": { "value": "{basis.space.block.md}" },
+          "padding-block-end": { "value": "{basis.space.none}" },
+          "padding-inline-start": { "value": "{basis.space.inline.3xl}" },
+          "padding-inline-end": { "value": "{basis.space.inline.3xl}" }
+        },
+        "body": {
+          "padding-inline-start": { "value": "{basis.space.inline.3xl}" },
+          "padding-inline-end": { "value": "{basis.space.inline.3xl}" }
+        },
+        "footer": {
+          "padding-block-end": { "value": "{basis.space.block.3xl}" },
+          "padding-inline-start": { "value": "{basis.space.inline.3xl}" },
+          "padding-inline-end": { "value": "{basis.space.inline.3xl}" }
+        },
         "heading": {
-          "color": { "value": "{basis.heading.color}" }
+          "color": { "value": "{basis.color.accent-3.color-document}" },
+          "line-height": { "value": "{basis.text.line-height.md}" }
+        },
+        "description": {
+          "color": { "value": "{basis.color.info.color-subtle}" }
+        },
+        "meta": {
+          "color": { "value": "{basis.color.info.color-subtle}" }
         },
         "archived": {
           "background-color": { "value": "{basis.color.disabled.bg-subtle}" },
@@ -180,6 +202,12 @@
           },
           "heading": {
             "color": { "value": "{basis.heading.color}" }
+          },
+          "description": {
+            "color": { "value": "{basis.color.default.color-active}" }
+          },
+          "meta": {
+            "color": { "value": "{basis.color.default.color-subtle}" }
           },
           "link-icon": {
             "color": { "value": "{basis.color.default.color-document}" }

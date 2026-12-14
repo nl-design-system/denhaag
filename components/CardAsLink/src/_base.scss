@@ -18,7 +18,20 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   --denhaag-card-as-link-decoration-paper-background-color: var(
     --denhaag-card-as-link-case-decoration-paper-background-color
   );
+  --denhaag-card-as-link-header-padding-block-start: var(--denhaag-card-as-link-case-header-padding-block-start);
+  --denhaag-card-as-link-header-padding-block-end: var(--denhaag-card-as-link-case-header-padding-block-end);
+  --denhaag-card-as-link-header-padding-inline-start: var(--denhaag-card-as-link-case-header-padding-inline-start);
+  --denhaag-card-as-link-header-padding-inline-end: var(--denhaag-card-as-link-case-header-padding-inline-end);
+  --denhaag-card-as-link-body-padding-inline-start: var(--denhaag-card-as-link-case-body-padding-inline-start);
+  --denhaag-card-as-link-body-padding-inline-end: var(--denhaag-card-as-link-case-body-padding-inline-end);
+  --denhaag-card-as-link-footer-padding-block-end: var(--denhaag-card-as-link-case-footer-padding-block-end);
+  --denhaag-card-as-link-footer-padding-inline-start: var(--denhaag-card-as-link-case-footer-padding-inline-start);
+  --denhaag-card-as-link-footer-padding-inline-end: var(--denhaag-card-as-link-case-footer-padding-inline-end);
   --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-case-heading-color);
+  --denhaag-card-as-link-heading-line-height: var(--denhaag-card-as-link-case-heading-line-height);
+  --denhaag-card-as-link-pre-heading-color: var(--denhaag-card-as-link-case-description-color);
+  --denhaag-card-as-link-description-color: var(--denhaag-card-as-link-case-description-color);
+  --denhaag-card-as-link-meta-color: var(--denhaag-card-as-link-case-meta-color);
 }
 
 @mixin case-hover {
@@ -42,6 +55,15 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   );
 }
 
+// Case has its own text colors for the heading, the pre-heading, the
+// description and the metadata. On focus they go back to the shared focus color.
+@mixin case-focus-text {
+  --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-focus-color);
+  --denhaag-card-as-link-pre-heading-color: var(--denhaag-card-as-link-focus-color);
+  --denhaag-card-as-link-description-color: var(--denhaag-card-as-link-focus-color);
+  --denhaag-card-as-link-meta-color: var(--denhaag-card-as-link-focus-color);
+}
+
 @mixin case-archived-default {
   --denhaag-card-as-link-background-color: var(--denhaag-card-as-link-case-archived-background-color);
   --denhaag-card-as-link-border-color: var(--denhaag-card-as-link-case-archived-border-color);
@@ -50,6 +72,12 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
     --denhaag-card-as-link-case-archived-decoration-background-color
   );
   --denhaag-card-as-link-heading-color: var(--denhaag-card-as-link-case-archived-heading-color);
+
+  // The pre-heading of an archived Case keeps its normal color, which is the
+  // same as the archived description color.
+  --denhaag-card-as-link-pre-heading-color: var(--denhaag-card-as-link-case-archived-description-color);
+  --denhaag-card-as-link-description-color: var(--denhaag-card-as-link-case-archived-description-color);
+  --denhaag-card-as-link-meta-color: var(--denhaag-card-as-link-case-archived-meta-color);
   --denhaag-card-as-link-link-icon-color: var(--denhaag-card-as-link-case-archived-link-icon-color);
 }
 
@@ -134,6 +162,14 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
   --denhaag-card-as-link-footer-column-gap: var(--denhaag-card-as-link-task-footer-column-gap);
 }
 
+// Only the Footer is pushed to the bottom when the card is taller than its
+// content (min-block-size). With justify-content: space-between the extra
+// space would be spread over all slots, including between the heading and
+// the description. The Task card resets this, because it places its slots itself.
+.denhaag-card-as-link__footer {
+  margin-block-start: auto;
+}
+
 // The modifier classes --hover, --focus and --active (e.g.
 // denhaag-card-as-link--hover) show the same styling as the native :hover,
 // :focus-within and :active states. They are meant for stories and tests, where
@@ -141,7 +177,6 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
 .denhaag-card-as-link {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   width: 100%;
   max-inline-size: var(--denhaag-card-as-link-max-inline-size);
   min-block-size: var(--denhaag-card-as-link-min-block-size);
@@ -209,6 +244,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
     &.denhaag-card-as-link--focus {
       @include card-focus-outline;
       @include case-focus;
+      @include case-focus-text;
     }
 
     // Same as above. Active must come after focus so it remains visible while clicking.
@@ -231,6 +267,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
       &.denhaag-card-as-link--focus {
         @include card-focus-outline;
         @include case-focus;
+        @include case-focus-text;
       }
 
       // Same as above again. Active must come after focus so it remains visible while clicking.
@@ -348,6 +385,7 @@ $denhaag-card-as-link-task-container-breakpoint: 30rem !default;
       grid-column: 2 / 4;
       grid-row: 3;
       justify-content: space-between;
+      margin-block-start: 0;
 
       --denhaag-card-as-link-footer-padding-block-start: 0;
       --denhaag-card-as-link-footer-padding-inline-start: var(--denhaag-card-as-link-header-padding-inline-start);

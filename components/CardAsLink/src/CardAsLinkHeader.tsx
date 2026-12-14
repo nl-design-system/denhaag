@@ -1,14 +1,14 @@
 import React, { HTMLAttributes, PropsWithChildren } from 'react';
 import clsx from 'clsx';
 
-export type CardAsLinkHeaderProps = HTMLAttributes<HTMLElement>;
+export type CardAsLinkHeaderProps = HTMLAttributes<HTMLDivElement>;
 
 export const CardAsLinkHeader = ({ className, children, ...props }: PropsWithChildren<CardAsLinkHeaderProps>) => {
   const classNames = clsx('denhaag-card-as-link__header', className);
   return (
-    <header className={classNames} {...props}>
+    <div className={classNames} {...props}>
       {children}
-    </header>
+    </div>
   );
 };
 

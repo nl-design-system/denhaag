@@ -1,4 +1,4 @@
-import React, { AnchorHTMLAttributes, ComponentType, HTMLAttributes, ReactNode } from 'react';
+import React, { AnchorHTMLAttributes, ComponentType, HTMLAttributes, ReactNode, useId } from 'react';
 import clsx from 'clsx';
 import { ArrowRightIcon } from '@gemeente-denhaag/icons';
 import { BasicLink } from '@gemeente-denhaag/link';
@@ -22,17 +22,20 @@ export type CardAsLinkHeadingLevel = 2 | 3 | 4 | 5 | 6;
 
 // Extends HTMLAttributes<HTMLDivElement>, like the Action does with its
 // element: all other props (className, id, data-*, aria-*) end up on the card.
+// `title` is left out of it, because the HTML `title` attribute is a string and
+// our `title` can be any ReactNode.
 // The modifier classes `denhaag-card-as-link--hover`, `--focus` and `--active`
 // (via `className`) show the matching state without a real mouse or keyboard
 // action (used by the stories).
-export interface CardAsLinkProps extends HTMLAttributes<HTMLDivElement> {
+export interface CardAsLinkProps extends Omit<HTMLAttributes<HTMLDivElement>, 'title'> {
   /** Small line of text above the heading/label, e.g. a status ("Pre-heading" in NLDS terms — not to be confused with the Pre-header slot) */
   preHeading?: ReactNode;
   /**
-   * `title`: the card's main title. Always shown, as a heading or as a label. Kept as `string` (not `ReactNode`) because it
-   * also serves as the accessible name (`aria-label`) for the icon-only footer link.
+   * `title`: the card's main title. Always shown, as a heading or as a label. Can contain
+   * markup (e.g. a <span lang="fr">). It also serves as the accessible name of the icon-only
+   * footer link: the link points to it with `aria-labelledby`.
    */
-  title: string;
+  title: ReactNode;
   /** `description`: additional descriptive text shown in the Body, below the title. */
   description?: ReactNode;
   /**
@@ -119,12 +122,17 @@ export const CardAsLink = ({
   const hasPreHeader = !hasDecoration && Boolean(preHeader);
   const hasLinkText = Boolean(linkText);
 
+  // Unique id of the title element, so the icon-only link can take its
+  // accessible name from the visible title (`aria-labelledby`).
+  const titleId = useId();
+
   const titleElement = headingLevel ? (
-    <Heading level={headingLevel} className="denhaag-card-as-link__heading">
+    <Heading id={titleId} level={headingLevel} className="denhaag-card-as-link__heading">
       {title}
     </Heading>
   ) : (
     <p
+      id={titleId}
       className={clsx(
         'denhaag-card-as-link__label',
         labelVisualLevel && `nl-heading nl-heading--level-${labelVisualLevel}`,
@@ -203,7 +211,7 @@ export const CardAsLink = ({
         </Meta>
         <div className="denhaag-card-as-link__link-icon">
           {!hasLinkText && (
-            <Action aria-label={title} href={href} Action={Link}>
+            <Action aria-labelledby={titleId} href={href} Action={Link}>
               <ArrowRightIcon className="denhaag-card-as-link__arrow" />
             </Action>
           )}
