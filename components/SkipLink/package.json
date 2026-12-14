@@ -31,7 +31,9 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@nl-design-system-candidate/skip-link-css": "1.0.5",
+    "@nl-design-system-candidate/skip-link-css": "1.0.5"
+  },
+  "dependencies": {
     "@nl-design-system-candidate/skip-link-react": "1.1.8"
   },
   "peerDependencies": {

@@ -31,7 +31,9 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@nl-design-system-candidate/number-badge-css": "1.1.6",
+    "@nl-design-system-candidate/number-badge-css": "1.1.6"
+  },
+  "dependencies": {
     "@nl-design-system-candidate/number-badge-react": "1.3.3"
   },
   "peerDependencies": {
