@@ -33,8 +33,10 @@
   "devDependencies": {
     "@gemeente-denhaag/icons": "workspace:*",
     "@nl-design-system-candidate/link-css": "3.0.0",
-    "@nl-design-system-candidate/link-react": "1.1.9",
     "clsx": "2.1.1"
+  },
+  "dependencies": {
+    "@nl-design-system-candidate/link-react": "1.1.9"
   },
   "peerDependencies": {
     "react": "18 || 19",
