@@ -308,3 +308,7 @@
     }
   }
 }
+
+.openforms-card__body .utrecht-html:not(.openforms-formio-content) p:not(:last-child) {
+  margin-bottom: var(--basis-space-block-2xl);
+}
