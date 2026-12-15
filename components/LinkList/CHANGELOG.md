@@ -1,5 +1,12 @@
 # @gemeente-denhaag/link-list
 
+## 6.3.5
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/link@4.2.4
+
 ## 6.3.4
 
 ### Patch Changes

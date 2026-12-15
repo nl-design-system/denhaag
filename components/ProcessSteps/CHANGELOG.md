@@ -1,5 +1,12 @@
 # @gemeente-denhaag/process-steps
 
+## 4.3.6
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+
 ## 4.3.5
 
 ### Patch Changes

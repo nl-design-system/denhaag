@@ -1,5 +1,12 @@
 # @gemeente-denhaag/side-navigation
 
+## 4.3.3
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/number-badge@2.2.4
+
 ## 4.3.2
 
 ### Patch Changes

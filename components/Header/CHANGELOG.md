@@ -1,5 +1,19 @@
 # @gemeente-denhaag/header
 
+## 5.1.4
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+  - @gemeente-denhaag/heading@2.2.4
+  - @gemeente-denhaag/link@4.2.4
+  - @gemeente-denhaag/paragraph@2.2.4
+  - @gemeente-denhaag/menu@4.4.3
+  - @gemeente-denhaag/breadcrumb@5.3.3
+  - @gemeente-denhaag/language-switcher@3.2.5
+  - @gemeente-denhaag/link-list@6.3.5
+
 ## 5.1.3
 
 ### Patch Changes

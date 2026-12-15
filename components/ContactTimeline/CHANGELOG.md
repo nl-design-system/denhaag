@@ -1,5 +1,13 @@
 # @gemeente-denhaag/contact-timeline
 
+## 4.1.7
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/paragraph@2.2.4
+  - @gemeente-denhaag/process-steps@4.3.6
+
 ## 4.1.6
 
 ### Patch Changes

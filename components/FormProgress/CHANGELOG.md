@@ -1,5 +1,12 @@
 # @gemeente-denhaag/form-progress
 
+## 4.1.5
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/link@4.2.4
+
 ## 4.1.4
 
 ### Patch Changes

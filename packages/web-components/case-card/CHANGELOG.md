@@ -1,5 +1,11 @@
 # @gemeente-denhaag/case-card-element
 
+## 3.2.7
+
+### Patch Changes
+
+- @gemeente-denhaag/card@5.2.2
+
 ## 3.2.6
 
 ### Patch Changes

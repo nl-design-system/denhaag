@@ -1,5 +1,13 @@
 # @gemeente-denhaag/alert
 
+## 4.1.7
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+  - @gemeente-denhaag/heading@2.2.4
+
 ## 4.1.6
 
 ### Patch Changes

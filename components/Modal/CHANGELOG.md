@@ -1,5 +1,12 @@
 # @gemeente-denhaag/modal
 
+## 3.2.2
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+
 ## 3.2.1
 
 ### Patch Changes
