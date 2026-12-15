@@ -1,5 +1,15 @@
 # @gemeente-denhaag/footer
 
+## 4.3.9
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/heading@2.2.4
+  - @gemeente-denhaag/link@4.2.4
+  - @gemeente-denhaag/paragraph@2.2.4
+  - @gemeente-denhaag/link-list@6.3.5
+
 ## 4.3.8
 
 ### Patch Changes

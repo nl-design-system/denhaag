@@ -1,5 +1,13 @@
 # @gemeente-denhaag/card-authentication
 
+## 2.1.8
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/link@4.2.4
+  - @gemeente-denhaag/card@5.2.2
+
 ## 2.1.7
 
 ### Patch Changes

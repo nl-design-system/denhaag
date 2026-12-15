@@ -1,5 +1,12 @@
 # @gemeente-denhaag/tab
 
+## 3.4.2
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/number-badge@2.2.4
+
 ## 3.4.1
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # @gemeente-denhaag/action
 
+## 4.4.6
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+  - @gemeente-denhaag/link@4.2.4
+
 ## 4.4.5
 
 ### Patch Changes

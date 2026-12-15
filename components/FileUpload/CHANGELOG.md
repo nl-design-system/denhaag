@@ -1,5 +1,13 @@
 # @gemeente-denhaag/file-upload
 
+## 1.1.7
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+  - @gemeente-denhaag/paragraph@2.2.4
+
 ## 1.1.6
 
 ### Patch Changes

@@ -1,5 +1,42 @@
 # @gemeente-denhaag/storybook
 
+## 6.2.4
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+  - @gemeente-denhaag/data-badge@2.2.4
+  - @gemeente-denhaag/heading@2.2.4
+  - @gemeente-denhaag/link@4.2.4
+  - @gemeente-denhaag/number-badge@2.2.4
+  - @gemeente-denhaag/paragraph@2.2.4
+  - @gemeente-denhaag/skip-link@1.2.4
+  - @gemeente-denhaag/action@4.4.6
+  - @gemeente-denhaag/alert@4.1.7
+  - @gemeente-denhaag/anchor-navigation@2.1.6
+  - @gemeente-denhaag/dotindicator@3.1.6
+  - @gemeente-denhaag/file-upload@1.1.7
+  - @gemeente-denhaag/header@5.1.4
+  - @gemeente-denhaag/menu@4.4.3
+  - @gemeente-denhaag/modal@3.2.2
+  - @gemeente-denhaag/process-steps@4.3.6
+  - @gemeente-denhaag/footer@4.3.9
+  - @gemeente-denhaag/hero@4.3.1
+  - @gemeente-denhaag/page-index@4.1.4
+  - @gemeente-denhaag/breadcrumb@5.3.3
+  - @gemeente-denhaag/card@5.2.2
+  - @gemeente-denhaag/card-authentication@2.1.8
+  - @gemeente-denhaag/dynamic-content@2.2.5
+  - @gemeente-denhaag/form-progress@4.1.5
+  - @gemeente-denhaag/link-list@6.3.5
+  - @gemeente-denhaag/quick-links@1.2.0
+  - @gemeente-denhaag/table@4.1.4
+  - @gemeente-denhaag/side-navigation@4.3.3
+  - @gemeente-denhaag/tab@3.4.2
+  - @gemeente-denhaag/contact-timeline@4.1.7
+  - @gemeente-denhaag/card-group@2.1.8
+
 ## 6.2.3
 
 ### Patch Changes

@@ -1,5 +1,28 @@
 # @gemeente-denhaag/components-react
 
+## 5.1.14
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+  - @gemeente-denhaag/link@4.2.4
+  - @gemeente-denhaag/action@4.4.6
+  - @gemeente-denhaag/alert@4.1.7
+  - @gemeente-denhaag/header@5.1.4
+  - @gemeente-denhaag/menu@4.4.3
+  - @gemeente-denhaag/process-steps@4.3.6
+  - @gemeente-denhaag/footer@4.3.9
+  - @gemeente-denhaag/page-index@4.1.4
+  - @gemeente-denhaag/card@5.2.2
+  - @gemeente-denhaag/form-progress@4.1.5
+  - @gemeente-denhaag/link-list@6.3.5
+  - @gemeente-denhaag/table@4.1.4
+  - @gemeente-denhaag/side-navigation@4.3.3
+  - @gemeente-denhaag/tab@3.4.2
+  - @gemeente-denhaag/contact-timeline@4.1.7
+  - @gemeente-denhaag/card-group@2.1.8
+
 ## 5.1.13
 
 ### Patch Changes

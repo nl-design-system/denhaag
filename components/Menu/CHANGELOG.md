@@ -1,5 +1,14 @@
 # @gemeente-denhaag/menu
 
+## 4.4.3
+
+### Patch Changes
+
+- Updated dependencies [6fc89a4]
+  - @gemeente-denhaag/button@4.0.1
+  - @gemeente-denhaag/number-badge@2.2.4
+  - @gemeente-denhaag/language-switcher@3.2.5
+
 ## 4.4.2
 
 ### Patch Changes
