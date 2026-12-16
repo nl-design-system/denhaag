@@ -23,7 +23,7 @@ const ParagraphsPreview = ({ text, contentComponent }: ParagraphsProps) => (
         {contentComponent ? (
           <SingleFormioComponent
             type="content"
-            key="paragraphs"
+            componentKey="paragraphs"
             label=""
             extraComponentProperties={{ html: renderToStaticMarkup(<Paragraphs text={text} />) }}
           />

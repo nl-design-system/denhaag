@@ -14,10 +14,9 @@ const toContentHtml = (content: string) =>
 const ContentPreview = ({ html, variant }: { html: string; variant: ContentVariant }) => (
   <SingleFormioComponent
     type="content"
-    key="content-preview"
+    componentKey="content-preview"
     label=""
     extraComponentProperties={{
-      key: 'content-preview',
       html: toContentHtml(html),
       customClass: variant === 'default' ? '' : variant,
     }}

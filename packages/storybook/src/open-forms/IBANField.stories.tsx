@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/IBANField',
   component: SingleFormioComponent,
   args: {
-    key: 'iban',
+    componentKey: 'iban',
     type: 'iban',
     label: 'IBAN',
   },

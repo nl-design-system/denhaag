@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/Email',
   component: SingleFormioComponent,
   args: {
-    key: 'email',
+    componentKey: 'email',
     type: 'email',
     label: 'Email',
   },
