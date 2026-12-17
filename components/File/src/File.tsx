@@ -7,6 +7,10 @@ interface FileProps {
   className?: string;
   name: string | ReactNode;
   href?: string;
+  /**
+   * The file extension to show, taken from `href` when left out.
+   */
+  extension?: string;
   size?: string;
   lastUpdated?: string;
   loading?: boolean;
@@ -20,6 +24,7 @@ interface FileProps {
 export const File = ({
   name,
   href = '#',
+  extension: explicitExtension,
   size,
   lastUpdated,
   className,
@@ -30,7 +35,9 @@ export const File = ({
   removableLabel = 'Verwijderen',
   onClick,
 }: FileProps) => {
-  const extension = href?.lastIndexOf('.') >= 0 ? href.substring(href.lastIndexOf('.') + 1, href.length) : undefined;
+  const extensionFromHref =
+    href?.lastIndexOf('.') >= 0 ? href.substring(href.lastIndexOf('.') + 1, href.length) : undefined;
+  const extension = explicitExtension ?? extensionFromHref;
   const lastUpdatedDate = lastUpdated ? new Date(lastUpdated).toLocaleDateString() : null;
   const FileTypeIcon = ({ ...props }) => {
     switch (extension) {
