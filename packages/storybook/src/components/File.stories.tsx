@@ -51,6 +51,10 @@ export const Button: Story = {
   },
 };
 
+export const ExplicitExtension: Story = {
+  args: { ...Default.args, href: 'https://example.com/download/123', extension: 'pdf' },
+};
+
 export const List: Story = {
   render: () => (
     <>
