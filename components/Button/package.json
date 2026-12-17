@@ -31,7 +31,7 @@
   },
   "bugs": "https://github.com/nl-design-system/denhaag/issues",
   "dependencies": {
-    "@nl-design-system-candidate/button-react": "1.1.0"
+    "@nl-design-system-candidate/button-react": "1.1.1"
   },
   "peerDependencies": {
     "react": "18 || 19",
