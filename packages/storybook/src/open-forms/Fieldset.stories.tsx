@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/Fieldset',
   component: SingleFormioComponent,
   args: {
-    key: 'fieldset',
+    componentKey: 'fieldset',
     type: 'fieldset',
     label: 'Fieldset',
     extraComponentProperties: {

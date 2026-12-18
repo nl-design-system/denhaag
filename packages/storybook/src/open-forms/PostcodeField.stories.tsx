@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/PostcodeField',
   component: SingleFormioComponent,
   args: {
-    key: 'postcode',
+    componentKey: 'postcode',
     type: 'postcode',
     label: 'Postcode',
     extraComponentProperties: {

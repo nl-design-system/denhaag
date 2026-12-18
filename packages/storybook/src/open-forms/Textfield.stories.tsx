@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/Textfield',
   component: SingleFormioComponent,
   args: {
-    key: 'textfield',
+    componentKey: 'textfield',
     type: 'textfield',
     label: 'Voornaam',
   },

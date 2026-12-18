@@ -3,8 +3,9 @@ import { Form, Formio, Templates } from 'react-formio';
 import OpenFormsModule from '@open-formulieren/sdk/formio-module';
 import OFLibrary from '@open-formulieren/sdk/formio-templates';
 import '@open-formulieren/sdk/styles.css';
+import '@gemeente-denhaag/open-forms/dist/index.css';
 
-export type FormConfiguration = { type: string; components: { type: string; key: string; label: string }[] };
+export type FormConfiguration = { type: string; components: { type: string; key?: string; label: string }[] };
 
 const useOpenFormsConfiguration = () => {
   const [isConfigured, setIsConfigured] = useState(Templates.current === OFLibrary);
@@ -48,17 +49,17 @@ const RenderFormioForm: React.FC<{ form: FormConfiguration }> = ({ form }) => {
 
 type SingleFormioComponentProps = {
   type: string;
-  key: string;
+  componentKey?: string;
   label: string;
   extraComponentProperties?: object;
 };
 
 export const SingleFormioComponent: React.FC<SingleFormioComponentProps> = ({
   type,
-  key,
+  componentKey,
   label,
   extraComponentProperties = {},
 }) => {
-  const component = { type, key, label, ...extraComponentProperties };
+  const component = { type, key: componentKey, label, ...extraComponentProperties };
   return <RenderFormioForm form={{ type: 'form', components: [component] }} />;
 };
