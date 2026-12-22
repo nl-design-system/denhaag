@@ -9,9 +9,11 @@
   border-radius: var(--utrecht-textbox-border-radius, var(--utrecht-form-control-border-radius, 0));
   border-style: solid;
   border-width: var(--utrecht-textbox-border-width, var(--utrecht-form-control-border-width));
+  box-sizing: border-box;
   display: flex;
   inline-size: 100%;
   max-inline-size: var(--utrecht-textbox-max-inline-size);
+  min-block-size: var(--utrecht-pointer-target-min-size, var(--basis-pointer-target-min-block-size, 44px));
 
   .pra-icon {
     align-items: center;
@@ -37,6 +39,9 @@
   .utrecht-textbox {
     --utrecht-textbox-border-width: 0;
     --utrecht-textbox-border-block-end-width: 0;
+
+    align-self: stretch;
+    min-block-size: 0; // The minimum size is set on .pra-textbox, so that it includes the border
 
     &:focus {
       --utrecht-focus-outline-width: 0;
