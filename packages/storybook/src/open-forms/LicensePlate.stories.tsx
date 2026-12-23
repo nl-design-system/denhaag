@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/LicensePlateField',
   component: SingleFormioComponent,
   args: {
-    key: 'licenseplate',
+    componentKey: 'licenseplate',
     type: 'licenseplate',
     label: 'Kentekennummer',
   },

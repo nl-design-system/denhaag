@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/BSNField',
   component: SingleFormioComponent,
   args: {
-    key: 'bsn',
+    componentKey: 'bsn',
     type: 'bsn',
     label: 'Burgerservicenummer (BSN)',
   },

@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/Columns',
   component: SingleFormioComponent,
   args: {
-    key: 'cosign',
+    componentKey: 'cosign',
     type: 'columns',
     extraComponentProperties: {
       columns: [

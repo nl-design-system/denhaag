@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/Checkbox',
   component: SingleFormioComponent,
   args: {
-    key: 'checkbox',
+    componentKey: 'checkbox',
     type: 'checkbox',
     label: 'Ik heb de voorwaarden gelezen en ga hiermee akkoord.',
   },

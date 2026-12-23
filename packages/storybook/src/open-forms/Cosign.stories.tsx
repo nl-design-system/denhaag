@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/Cosign',
   component: SingleFormioComponent,
   args: {
-    key: 'cosign',
+    componentKey: 'cosign',
     type: 'cosign',
     label: 'Co-signer email address',
     validateOn: 'blur',

@@ -7,7 +7,7 @@ const meta: Meta = {
   title: 'Open Formulieren/PhoneNumber',
   component: SingleFormioComponent,
   args: {
-    key: 'phone-number',
+    componentKey: 'phone-number',
     type: 'phoneNumber',
     label: 'Telefoonnummer',
     extraComponentProperties: {
