@@ -17,5 +17,11 @@
   &:focus,
   &--focus {
     border-width: var(--denhaag-select-focus-border-width);
+
+    // Utrecht only sets the outline on :focus-visible, we want it on every focus
+    outline-color: var(--utrecht-focus-outline-color, revert);
+    outline-offset: var(--utrecht-focus-outline-offset, revert);
+    outline-style: var(--utrecht-focus-outline-style, revert);
+    outline-width: var(--utrecht-focus-outline-width, revert);
   }
 }
