@@ -230,17 +230,6 @@ export const LabelProp: Story = {
   args: { children: undefined, label: 'Opslaan' },
 };
 
-export const FormattedLabel: Story = {
-  args: {
-    iconEnd: <ArrowRightIcon />,
-    children: (
-      <>
-        Ga naar <strong>stap 2</strong>
-      </>
-    ),
-  },
-};
-
 export const LongLabel: Story = {
   args: {
     children: 'Een hele lange tekst in een button, die over meerdere regels kan doorlopen als er weinig ruimte is',
