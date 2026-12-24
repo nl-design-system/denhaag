@@ -1,5 +1,16 @@
 # @gemeente-denhaag/storybook
 
+## 6.2.5
+
+### Patch Changes
+
+- Updated dependencies [4c2f2cf]
+- Updated dependencies [5920387]
+  - @gemeente-denhaag/open-forms@2.6.5
+  - @gemeente-denhaag/design-tokens@2.0.1
+  - @gemeente-denhaag/select@3.2.4
+  - @gemeente-denhaag/text-input@3.2.4
+
 ## 6.2.4
 
 ### Patch Changes

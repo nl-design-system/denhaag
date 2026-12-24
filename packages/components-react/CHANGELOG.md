@@ -1,5 +1,13 @@
 # @gemeente-denhaag/components-react
 
+## 5.1.15
+
+### Patch Changes
+
+- Updated dependencies [5920387]
+  - @gemeente-denhaag/select@3.2.4
+  - @gemeente-denhaag/text-input@3.2.4
+
 ## 5.1.14
 
 ### Patch Changes
