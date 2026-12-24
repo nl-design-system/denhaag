@@ -43,14 +43,16 @@
   --of-utrecht-form-label-checkbox-padding-block-end: 11px;
   --of-utrecht-form-label-checkbox-padding-block-start: 11px;
   --of-utrecht-form-field-checkbox-margin-block-start: 0;
-  --of-utrecht-form-label-checkbox-focus-within-outline: 1px solid var(--basis-color-action-2-border-hover);
+  --of-utrecht-form-label-checkbox-focus-within-outline: var(--basis-border-width-md) solid
+    var(--basis-color-info-border-hover);
   --of-utrecht-form-field-checkbox-label-margin-block-end: 0;
   --of-utrecht-form-label-radio-padding-block-start: 4px;
   --of-utrecht-form-label-radio-padding-inline-start: 4px;
   --of-utrecht-form-label-radio-padding-block-end: 4px;
   --of-utrecht-form-label-radio-padding-inline-end: 4px;
   --of-utrecht-form-field-radio-label-margin-block-end: 0;
-  --of-utrecht-form-label-radio-focus-within-outline: 1px solid var(--basis-color-action-2-border-hover);
+  --of-utrecht-form-label-radio-focus-within-outline: var(--basis-border-width-md) solid
+    var(--basis-color-info-border-hover);
   --of-utrecht-form-field-radio-margin-block-start: 8px;
   --of-file-upload-drop-area-padding: 15px;
   --of-previous-link-display-start: flex;
@@ -189,6 +191,28 @@
   border-block-end-color: var(--basis-form-control-border-color, currentColor);
   padding-bottom: 16px;
   margin-bottom: 16px;
+}
+
+/* Signature: rand om de refresh-knop */
+/* stylelint-disable-next-line selector-class-pattern */
+.denhaag-theme .signature-pad-refresh.utrecht-button--subtle {
+  --utrecht-button-subtle-border-width: var(--basis-border-width-md);
+  --utrecht-button-subtle-border-color: var(--basis-color-action-1-border-default);
+  --utrecht-button-subtle-hover-background-color: var(--basis-color-transparent);
+  --utrecht-button-subtle-hover-border-color: var(--basis-color-action-1-border-hover);
+  --utrecht-button-subtle-active-background-color: var(--basis-color-transparent);
+  --utrecht-button-subtle-active-border-color: var(--basis-color-action-1-border-active);
+  --utrecht-action-activate-cursor: pointer;
+
+  inset-block-start: var(--basis-space-block-lg);
+  inset-inline-start: var(--basis-space-inline-lg);
+
+  /* Focus-kleur alleen bij toetsenbordfocus, niet na een muisklik (zoals nl-button) */
+  &:focus:not(:focus-visible) {
+    --utrecht-button-subtle-focus-background-color: var(--basis-color-transparent);
+    --utrecht-button-subtle-focus-border-color: var(--basis-color-action-1-border-default);
+    --utrecht-button-subtle-focus-color: var(--basis-color-action-1-color-default);
+  }
 }
 
 .denhaag-theme .of-previous-link {
