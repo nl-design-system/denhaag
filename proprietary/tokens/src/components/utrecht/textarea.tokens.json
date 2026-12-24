@@ -2,11 +2,11 @@
   "utrecht": {
     "textarea": {
       "background-color": {},
-      "border-bottom-width": { "value": "1px" },
-      "border-color": { "value": "{denhaag.color.grey.500}" },
-      "border-radius": { "value": "3px" },
-      "border-width": { "value": "1px" },
-      "color": { "value": "{denhaag.color.grey.600}" },
+      "border-bottom-width": { "value": "{basis.form-control.border-width}" },
+      "border-color": { "value": "{basis.form-control.border-color}" },
+      "border-radius": { "value": "{basis.form-control.border-radius}" },
+      "border-width": { "value": "{basis.form-control.border-width}" },
+      "color": { "value": "{basis.form-control.color}" },
       "font-family": {
         "value": "{basis.form-control.font-family}"
       },
@@ -17,31 +17,31 @@
         "value": "{basis.form-control.line-height}"
       },
       "max-inline-size": {},
-      "min-block-size": {},
-      "padding-block-end": {},
-      "padding-block-start": {},
-      "padding-inline-end": {},
-      "padding-inline-start": {},
+      "min-block-size": { "value": "{basis.pointer-target.min-block-size}" },
+      "padding-block-end": { "value": "{basis.space.block.md}" },
+      "padding-block-start": { "value": "{basis.space.block.md}" },
+      "padding-inline-end": { "value": "{basis.form-control.padding-inline-end}" },
+      "padding-inline-start": { "value": "{basis.form-control.padding-inline-start}" },
       "placeholder": {
         "color": {}
       },
       "disabled": {
-        "border-color": { "value": "{utrecht.form-control.disabled.border-color}" },
-        "background-color": { "value": "{utrecht.form-control.disabled.background-color}" },
-        "color": { "value": "{utrecht.form-control.disabled.color}" }
+        "border-color": { "value": "{basis.form-control.disabled.border-color}" },
+        "background-color": { "value": "{basis.form-control.disabled.background-color}" },
+        "color": {}
       },
       "focus": {
-        "background-color": { "value": "{utrecht.form-control.focus.background-color}" },
-        "border-color": { "value": "{utrecht.form-control.focus.border-color}" },
-        "border-width": { "value": "{utrecht.form-control.focus.border-width}" },
-        "color": { "value": "{utrecht.form-control.focus.color}" }
+        "background-color": { "value": "{basis.form-control.focus.background-color}" },
+        "border-color": { "value": "{basis.form-control.focus.border-color}" },
+        "border-width": { "value": "{basis.form-control.focus.border-width}" },
+        "color": { "value": "{basis.form-control.focus.color}" }
       },
       "invalid": {
-        "background-color": { "value": "{utrecht.form-control.invalid.background-color}" },
-        "border-color": { "value": "{utrecht.form-control.invalid.border-color}" },
-        "border-width": { "value": "{utrecht.form-control.invalid.border-width}" },
-        "border-bottom-width": { "value": "{utrecht.form-control.invalid.border-width}" },
-        "color": { "value": "{utrecht.form-control.invalid.color}" }
+        "background-color": { "value": "{basis.form-control.invalid.background-color}" },
+        "border-color": { "value": "{basis.form-control.invalid.border-color}" },
+        "border-width": { "value": "{basis.form-control.invalid.border-width}" },
+        "border-bottom-width": { "value": "{basis.form-control.invalid.border-width}" },
+        "color": {}
       },
       "read-only": {
         "background-color": {},

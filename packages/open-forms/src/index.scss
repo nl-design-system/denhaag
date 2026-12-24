@@ -163,6 +163,19 @@
   padding-block-end: var(--utrecht-form-field-invalid-padding-inline-start);
 }
 
+// Same cursor as the NL Design System button, without changing checkboxes, radio buttons and labels
+.denhaag-theme .utrecht-button {
+  --utrecht-action-activate-cursor: pointer;
+
+  // Utrecht shows the focus colors on every :focus, the NL Design System button only on :focus-visible.
+  // Without this the button stays yellow after a mouse click.
+  &:focus:not(:focus-visible) {
+    --_utrecht-button-focus-background-color: var(--_utrecht-button-background-color);
+    --_utrecht-button-focus-border-color: var(--_utrecht-button-border-color);
+    --_utrecht-button-focus-color: var(--_utrecht-button-color);
+  }
+}
+
 .denhaag-theme .openforms-toolbar {
   --utrecht-button-min-inline-size: 120px;
 }
@@ -175,7 +188,7 @@
   margin-inline-start: 0;
   border-block-end-width: 1px;
   border-block-end-style: solid;
-  border-block-end-color: var(--basis-color-default-border-hover, currentColor);
+  border-block-end-color: var(--basis-form-control-border-color, currentColor);
   padding-bottom: 16px;
   margin-bottom: 16px;
 }

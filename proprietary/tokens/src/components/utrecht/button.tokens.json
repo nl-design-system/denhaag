@@ -193,14 +193,54 @@
           "background-color": {
             "value": "{basis.color.negative-inverse.bg-default}"
           },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.negative-inverse.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.negative-inverse.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative-inverse.color-active}"
+            }
+          },
           "hover": {
             "background-color": {
               "value": "{basis.color.negative-inverse.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative-inverse.color-hover}"
+            }
+          },
+          "pressed": {
+            "background-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "border-color": {
+              "value": "{basis.color.negative.border-default}"
+            },
+            "color": {
+              "value": "{basis.color.negative.color-default}"
             }
           },
           "focus": {
             "background-color": {
-              "value": "{basis.color.negative-inverse.bg-hover}"
+              "value": "{basis.focus.background-color}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.focus.color}"
             }
           }
         }
@@ -358,6 +398,61 @@
           },
           "color": {
             "value": "{basis.focus.color}"
+          }
+        },
+        "danger": {
+          "background-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "border-color": {
+            "value": "{basis.color.transparent}"
+          },
+          "color": {
+            "value": "{basis.color.negative.color-default}"
+          },
+          "active": {
+            "background-color": {
+              "value": "{basis.color.negative.bg-active}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative.color-active}"
+            }
+          },
+          "hover": {
+            "background-color": {
+              "value": "{basis.color.negative.bg-hover}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative.color-hover}"
+            }
+          },
+          "pressed": {
+            "background-color": {
+              "value": "{basis.color.negative-inverse.bg-default}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.color.negative-inverse.color-default}"
+            }
+          },
+          "focus": {
+            "background-color": {
+              "value": "{basis.focus.background-color}"
+            },
+            "border-color": {
+              "value": "{basis.color.transparent}"
+            },
+            "color": {
+              "value": "{basis.focus.color}"
+            }
           }
         }
       }
